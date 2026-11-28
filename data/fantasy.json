@@ -205,9 +205,9 @@
   "426": {
    "web": "B.Fernandes",
    "club": "MUN",
-   "status": "d",
-   "chance": 75,
-   "news": "Illness - 75% chance of playing",
+   "status": "a",
+   "chance": 100,
+   "news": "",
    "price": 11.6,
    "form": "3.5",
    "sel": "19.9",
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-11-28 16:19"
+ "updated": "2026-11-28 17:21"
 }
