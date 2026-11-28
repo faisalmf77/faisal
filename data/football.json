@@ -65,10 +65,10 @@
    "name": "COV @ LEE",
    "home": "Leeds United",
    "away": "Coventry City",
-   "hs": "2",
+   "hs": "3",
    "as": "0",
-   "state": "in",
-   "detail": "62'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-28T15:00Z",
@@ -76,9 +76,9 @@
    "home": "Manchester United",
    "away": "Brentford",
    "hs": "0",
-   "as": "2",
-   "state": "in",
-   "detail": "61'"
+   "as": "4",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-28T17:30Z",
@@ -117,18 +117,18 @@
    "rank": "4"
   },
   {
-   "team": "AFC Bournemouth",
-   "gamesPlayed": "11",
-   "points": "18",
+   "team": "Brentford",
+   "gamesPlayed": "12",
+   "points": "20",
    "rank": "5"
   },
   {
-   "team": "Brentford",
-   "gamesPlayed": "11",
-   "points": "17",
+   "team": "Leeds United",
+   "gamesPlayed": "12",
+   "points": "20",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-11-28 19:18"
+ "updated": "2026-11-28 20:15"
 }
