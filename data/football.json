@@ -11,14 +11,14 @@
    "detail": "FT"
   },
   "next": {
-   "date": "2026-11-28T12:15Z",
-   "name": "NSR @ HAZ",
-   "home": "Al Hazem",
-   "away": "Al Nassr",
+   "date": "2026-12-04T17:30Z",
+   "name": "QAD @ NSR",
+   "home": "Al Nassr",
+   "away": "Al Qadsiah",
    "hs": {},
    "as": {},
    "state": "pre",
-   "detail": "11/28 - 7:15 AM EST"
+   "detail": "12/4 - 12:30 PM EST"
   },
   "pos": {
    "team": "Al Nassr",
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-28 14:18"
+ "updated": "2026-11-28 15:22"
 }
