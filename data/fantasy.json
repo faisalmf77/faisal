@@ -75,7 +75,7 @@
    "news": "Shoulder injury - 75% chance of playing",
    "price": 6.2,
    "form": "3.0",
-   "sel": "42.7",
+   "sel": "42.6",
    "pts": 61,
    "fx": [
     {
@@ -129,7 +129,7 @@
    "news": "",
    "price": 5.5,
    "form": "0.8",
-   "sel": "18.1",
+   "sel": "18.0",
    "pts": 45,
    "fx": [
     {
@@ -236,9 +236,9 @@
    "chance": null,
    "news": "",
    "price": 7.8,
-   "form": "1.0",
-   "sel": "16.7",
-   "pts": 47,
+   "form": "1.2",
+   "sel": "16.6",
+   "pts": 48,
    "fx": [
     {
      "gw": 13,
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-11-28 18:20"
+ "updated": "2026-11-28 19:18"
 }
