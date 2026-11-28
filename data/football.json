@@ -85,10 +85,10 @@
    "name": "AVL @ IPS",
    "home": "Ipswich Town",
    "away": "Aston Villa",
-   "hs": "1",
+   "hs": "2",
    "as": "2",
    "state": "in",
-   "detail": "HT"
+   "detail": "90'+1'"
   }
  ],
  "plTop": [
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-28 21:20"
+ "updated": "2026-11-28 22:19"
 }
