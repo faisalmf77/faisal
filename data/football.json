@@ -77,18 +77,18 @@
    "away": "Newcastle United",
    "hs": "0",
    "as": "1",
-   "state": "in",
-   "detail": "61'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-29T14:05Z",
    "name": "HUL @ CRY",
    "home": "Crystal Palace",
    "away": "Hull City",
-   "hs": "0",
-   "as": "2",
-   "state": "in",
-   "detail": "61'"
+   "hs": "2",
+   "as": "3",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -96,9 +96,9 @@
    "home": "Fulham",
    "away": "AFC Bournemouth",
    "hs": "1",
-   "as": "1",
-   "state": "in",
-   "detail": "59'"
+   "as": "2",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -106,9 +106,9 @@
    "home": "Sunderland",
    "away": "Tottenham Hotspur",
    "hs": "0",
-   "as": "1",
-   "state": "in",
-   "detail": "60'"
+   "as": "2",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-29T16:30Z",
@@ -130,7 +130,7 @@
   },
   {
    "team": "Brighton & Hove Albion",
-   "gamesPlayed": "11",
+   "gamesPlayed": "12",
    "points": "22",
    "rank": "2"
   },
@@ -147,18 +147,18 @@
    "rank": "4"
   },
   {
-   "team": "Brentford",
+   "team": "AFC Bournemouth",
    "gamesPlayed": "12",
-   "points": "20",
+   "points": "21",
    "rank": "5"
   },
   {
-   "team": "Leeds United",
+   "team": "Brentford",
    "gamesPlayed": "12",
    "points": "20",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-11-29 18:25"
+ "updated": "2026-11-29 19:20"
 }
