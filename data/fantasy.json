@@ -181,7 +181,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "price": 4.2,
+   "price": 4.1,
    "form": "0.5",
    "sel": "1.2",
    "pts": 10,
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-11-28 23:20"
+ "updated": "2026-11-29 07:23"
 }
