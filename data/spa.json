@@ -1,55 +1,5 @@
 {
- "items": [
-  {
-   "title": "اقتصادي / المدينة المنورة ثالث أكبر مناطق المملكة إنتاجًا للتمور بـ402.5 ألف طن",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EckVJdWg5ZU1lcHYyaEtSQzh4ZjJBdlVmV21yNC04aXNHM0FsdlkzcVBpSVpENmJwTGJmZmFTTkFlS0xvWHc2aWJR?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "29 Nov 2026"
-  },
-  {
-   "title": "ثقافي / بستان المستظل في المدينة المنورة.. ذاكرة تاريخية بجوار مسجد قباء",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Bdkp3TU0xNS10WFRBNkZsV1phTmQzVXpSalRYVXFYVkI5R3lLWjNxcEFwd05HQ1BSWERDZWg0aDYxb1BvOTdtQzBB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "29 Nov 2026"
-  },
-  {
-   "title": "عام / مسجد السقيا بالمدينة المنورة.. معلم تاريخي يستحضر أحداث غزوة بدر",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KUmQwdXhqcFFTUlJnRHdmZ21JaXN1d3h1UHZVS0t4V1JzZDFoWVRWa3RnTXlvSUJzWUNYei1tbDY3bEd6dlVXYXFB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "29 Nov 2026"
-  },
-  {
-   "title": "رياضي / الاتحاد يكسب نيوم في الجولة الـ 13 من الدوري السعودي للمحترفين",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCXzRFZlJXNXc5THdFbVljVWZpVUFYUEZQMUpCd3NDSTktbVRhMVB1WnFGeWlBb3ZPZmM2aUFNWEI4N2NNcVE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Nov 2026"
-  },
-  {
-   "title": "سياحة وترفيه / الطيران الشراعي في بدر.. مغامرة جوية تكشف تنوع الطبيعة وتثري التجربة السياحية",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54UHZOVVhKd28zQWhDSjV0cEw0U3FNeWMyOXd5TDAxQ2xBWUtRZnpSN1BsQzNoM245ZHFqWkRPVGNLMS15RFE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Nov 2026"
-  },
-  {
-   "title": "رياضي / القادسية يتغلب على الفيحاء ويتصدر الدوري السعودي للمحترفين مؤقتًا",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fWTBoNUJsSldWejJQa3o3WmdkNjVZZURhaTRzRG5CdVhJVFllZnYxMlY2Qm51QXVwYWVJcERfTkw2WXVxRlE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "27 Nov 2026"
-  },
-  {
-   "title": "عام / أمانة الرياض تنفذ حملة رقابية على عربات التأجير في 79 حديقة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaGE4cVRWR2REcEctdVQ0a2xyME5IZURUTF9YWXRMZWtETGFxU2tWazdGZldkMzIxV2w1TXdFQk5RU3VmVlE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Nov 2026"
-  },
-  {
-   "title": "رياضي / الدوري السعودي للمحترفين: الهلال يحافظ على الصدارة.. والقادسية والنصر يواصلان الملاحقة",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15NDlRTVZDUGlEdDEwcHJtMFVNdk42cFh1c0NOQzhSdTJMNFVobWg4UVNMRFFzdDlNLWhJWlBOM2FfMGhzM2tjREtB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Nov 2026"
-  }
- ],
- "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
- "ok": true,
- "updated": "2026-11-29 15:23"
+ "ok": false,
+ "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "updated": "2026-11-29 16:23"
 }

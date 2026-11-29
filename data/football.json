@@ -65,10 +65,10 @@
    "name": "LIV @ EVE",
    "home": "Everton",
    "away": "Liverpool",
-   "hs": "0",
+   "hs": "1",
    "as": "1",
    "state": "in",
-   "detail": "23'"
+   "detail": "66'"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -160,5 +160,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-29 15:23"
+ "updated": "2026-11-29 16:23"
 }
