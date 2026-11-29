@@ -67,8 +67,8 @@
    "away": "Liverpool",
    "hs": "1",
    "as": "1",
-   "state": "in",
-   "detail": "66'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -76,9 +76,9 @@
    "home": "Brighton & Hove Albion",
    "away": "Newcastle United",
    "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "as": "1",
+   "state": "in",
+   "detail": "15'"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -87,8 +87,8 @@
    "away": "Hull City",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "14'"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -97,8 +97,8 @@
    "away": "AFC Bournemouth",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "14'"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -107,8 +107,8 @@
    "away": "Tottenham Hotspur",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "15'"
   },
   {
    "date": "2026-11-29T16:30Z",
@@ -142,8 +142,8 @@
   },
   {
    "team": "Liverpool",
-   "gamesPlayed": "11",
-   "points": "21",
+   "gamesPlayed": "12",
+   "points": "22",
    "rank": "4"
   },
   {
@@ -160,5 +160,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-29 16:23"
+ "updated": "2026-11-29 17:19"
 }
