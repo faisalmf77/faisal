@@ -78,7 +78,7 @@
    "hs": "0",
    "as": "1",
    "state": "in",
-   "detail": "15'"
+   "detail": "61'"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -86,19 +86,19 @@
    "home": "Crystal Palace",
    "away": "Hull City",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "state": "in",
-   "detail": "14'"
+   "detail": "61'"
   },
   {
    "date": "2026-11-29T14:05Z",
    "name": "BOU @ FUL",
    "home": "Fulham",
    "away": "AFC Bournemouth",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "1",
    "state": "in",
-   "detail": "14'"
+   "detail": "59'"
   },
   {
    "date": "2026-11-29T14:05Z",
@@ -106,9 +106,9 @@
    "home": "Sunderland",
    "away": "Tottenham Hotspur",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "state": "in",
-   "detail": "15'"
+   "detail": "60'"
   },
   {
    "date": "2026-11-29T16:30Z",
@@ -160,5 +160,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-29 17:19"
+ "updated": "2026-11-29 18:25"
 }
