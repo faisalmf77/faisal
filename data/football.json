@@ -115,10 +115,10 @@
    "name": "MNC @ ARS",
    "home": "Arsenal",
    "away": "Manchester City",
-   "hs": "1",
-   "as": "1",
+   "hs": "2",
+   "as": "2",
    "state": "in",
-   "detail": "HT"
+   "detail": "90'+2'"
   }
  ],
  "plTop": [
@@ -160,5 +160,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-29 20:22"
+ "updated": "2026-11-29 21:21"
 }
