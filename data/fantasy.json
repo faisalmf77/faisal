@@ -6,11 +6,6 @@
  },
  "events": [
   {
-   "id": 12,
-   "name": "Gameweek 12",
-   "deadline": "2026-11-27T18:30:00Z"
-  },
-  {
    "id": 13,
    "name": "Gameweek 13",
    "deadline": "2026-12-01T18:30:00Z"
@@ -64,6 +59,11 @@
    "id": 23,
    "name": "Gameweek 23",
    "deadline": "2027-01-30T11:00:00Z"
+  },
+  {
+   "id": 24,
+   "name": "Gameweek 24",
+   "deadline": "2027-02-06T13:30:00Z"
   }
  ],
  "players": {
@@ -128,7 +128,7 @@
    "chance": 100,
    "news": "",
    "price": 5.5,
-   "form": "1.8",
+   "form": "1.7",
    "sel": "18.0",
    "pts": 49,
    "fx": [
@@ -155,7 +155,7 @@
    "chance": null,
    "news": "",
    "price": 5.6,
-   "form": "4.5",
+   "form": "3.0",
    "sel": "51.2",
    "pts": 78,
    "fx": [
@@ -182,7 +182,7 @@
    "chance": null,
    "news": "",
    "price": 4.1,
-   "form": "0.5",
+   "form": "0.3",
    "sel": "1.2",
    "pts": 10,
    "fx": [
@@ -237,7 +237,7 @@
    "news": "",
    "price": 7.7,
    "form": "1.3",
-   "sel": "15.5",
+   "sel": "15.4",
    "pts": 48,
    "fx": [
     {
@@ -290,7 +290,7 @@
    "chance": null,
    "news": "",
    "price": 6.4,
-   "form": "4.5",
+   "form": "5.3",
    "sel": "49.6",
    "pts": 76,
    "fx": [
@@ -317,7 +317,7 @@
    "chance": 100,
    "news": "",
    "price": 15.7,
-   "form": "3.8",
+   "form": "4.3",
    "sel": "75.6",
    "pts": 81,
    "fx": [
@@ -398,7 +398,7 @@
    "chance": null,
    "news": "",
    "price": 3.8,
-   "form": "1.0",
+   "form": "0.7",
    "sel": "9.1",
    "pts": 22,
    "fx": [
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-11-30 17:26"
+ "updated": "2026-11-30 18:20"
 }
