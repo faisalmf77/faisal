@@ -79,6 +79,13 @@
    "pts": 63,
    "fx": [
     {
+     "gw": 13,
+     "opp": "BRE",
+     "home": false,
+     "kickoff": "2026-12-02T20:15:00Z",
+     "diff": 4
+    },
+    {
      "gw": 14,
      "opp": "TOT",
      "home": false,
@@ -98,6 +105,13 @@
    "sel": "47.4",
    "pts": 58,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "BRE",
+     "home": false,
+     "kickoff": "2026-12-02T20:15:00Z",
+     "diff": 4
+    },
     {
      "gw": 14,
      "opp": "TOT",
@@ -119,6 +133,13 @@
    "pts": 49,
    "fx": [
     {
+     "gw": 13,
+     "opp": "LEE",
+     "home": true,
+     "kickoff": "2026-12-02T19:30:00Z",
+     "diff": 3
+    },
+    {
      "gw": 14,
      "opp": "BRE",
      "home": false,
@@ -138,6 +159,13 @@
    "sel": "51.2",
    "pts": 78,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "BOU",
+     "home": false,
+     "kickoff": "2026-12-02T20:15:00Z",
+     "diff": 4
+    },
     {
      "gw": 14,
      "opp": "NFO",
@@ -159,6 +187,13 @@
    "pts": 10,
    "fx": [
     {
+     "gw": 13,
+     "opp": "HUL",
+     "home": false,
+     "kickoff": "2026-12-02T19:30:00Z",
+     "diff": 2
+    },
+    {
      "gw": 14,
      "opp": "BHA",
      "home": true,
@@ -174,10 +209,17 @@
    "chance": 100,
    "news": "",
    "price": 11.6,
-   "form": "4.5",
+   "form": "5.3",
    "sel": "19.6",
    "pts": 51,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "NEW",
+     "home": false,
+     "kickoff": "2026-12-02T20:15:00Z",
+     "diff": 3
+    },
     {
      "gw": 14,
      "opp": "COV",
@@ -194,10 +236,17 @@
    "chance": null,
    "news": "",
    "price": 7.7,
-   "form": "1.2",
+   "form": "1.3",
    "sel": "15.5",
    "pts": 48,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "NEW",
+     "home": false,
+     "kickoff": "2026-12-02T20:15:00Z",
+     "diff": 3
+    },
     {
      "gw": 14,
      "opp": "COV",
@@ -214,10 +263,17 @@
    "chance": null,
    "news": "",
    "price": 8.3,
-   "form": "4.5",
+   "form": "3.0",
    "sel": "53.7",
    "pts": 59,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "CRY",
+     "home": true,
+     "kickoff": "2026-12-02T19:30:00Z",
+     "diff": 2
+    },
     {
      "gw": 14,
      "opp": "LIV",
@@ -239,6 +295,13 @@
    "pts": 76,
    "fx": [
     {
+     "gw": 13,
+     "opp": "BOU",
+     "home": false,
+     "kickoff": "2026-12-02T20:15:00Z",
+     "diff": 4
+    },
+    {
      "gw": 14,
      "opp": "NFO",
      "home": false,
@@ -258,6 +321,13 @@
    "sel": "75.6",
    "pts": 81,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "LEE",
+     "home": true,
+     "kickoff": "2026-12-02T19:30:00Z",
+     "diff": 3
+    },
     {
      "gw": 14,
      "opp": "BRE",
@@ -279,6 +349,13 @@
    "pts": 47,
    "fx": [
     {
+     "gw": 13,
+     "opp": "CRY",
+     "home": true,
+     "kickoff": "2026-12-02T19:30:00Z",
+     "diff": 2
+    },
+    {
      "gw": 14,
      "opp": "LIV",
      "home": true,
@@ -298,6 +375,13 @@
    "sel": "13.7",
    "pts": 0,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "FUL",
+     "home": true,
+     "kickoff": "2026-12-03T20:00:00Z",
+     "diff": 2
+    },
     {
      "gw": 14,
      "opp": "ARS",
@@ -319,6 +403,13 @@
    "pts": 22,
    "fx": [
     {
+     "gw": 13,
+     "opp": "COV",
+     "home": false,
+     "kickoff": "2026-12-01T20:00:00Z",
+     "diff": 2
+    },
+    {
      "gw": 14,
      "opp": "LEE",
      "home": false,
@@ -338,6 +429,13 @@
    "sel": "5.1",
    "pts": 4,
    "fx": [
+    {
+     "gw": 13,
+     "opp": "CHE",
+     "home": false,
+     "kickoff": "2026-12-02T19:30:00Z",
+     "diff": 4
+    },
     {
      "gw": 14,
      "opp": "AVL",
@@ -359,6 +457,13 @@
    "pts": 0,
    "fx": [
     {
+     "gw": 13,
+     "opp": "TOT",
+     "home": false,
+     "kickoff": "2026-12-03T20:00:00Z",
+     "diff": 3
+    },
+    {
      "gw": 14,
      "opp": "EVE",
      "home": false,
@@ -369,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-11-30 15:23"
+ "updated": "2026-11-30 16:19"
 }
