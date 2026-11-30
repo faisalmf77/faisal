@@ -61,64 +61,14 @@
  ],
  "pl": [
   {
-   "date": "2026-11-29T12:00Z",
-   "name": "LIV @ EVE",
-   "home": "Everton",
-   "away": "Liverpool",
-   "hs": "1",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-11-29T14:05Z",
-   "name": "NEW @ BHA",
-   "home": "Brighton & Hove Albion",
-   "away": "Newcastle United",
+   "date": "2026-12-01T20:00Z",
+   "name": "IPS @ COV",
+   "home": "Coventry City",
+   "away": "Ipswich Town",
    "hs": "0",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-11-29T14:05Z",
-   "name": "HUL @ CRY",
-   "home": "Crystal Palace",
-   "away": "Hull City",
-   "hs": "2",
-   "as": "3",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-11-29T14:05Z",
-   "name": "BOU @ FUL",
-   "home": "Fulham",
-   "away": "AFC Bournemouth",
-   "hs": "1",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-11-29T14:05Z",
-   "name": "TOT @ SUN",
-   "home": "Sunderland",
-   "away": "Tottenham Hotspur",
-   "hs": "0",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-11-29T16:30Z",
-   "name": "MNC @ ARS",
-   "home": "Arsenal",
-   "away": "Manchester City",
-   "hs": "2",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -160,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-11-30 07:17"
+ "updated": "2026-11-30 08:24"
 }
