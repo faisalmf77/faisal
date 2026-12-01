@@ -19,16 +19,16 @@
    "date": "30 Nov 2026"
   },
   {
-   "title": "بيئي / أمطار على منطقة تبوك",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE42UVNxYUtXeXRjaC1XWTBmV19FekZLdU1WUW1jaDkyd2Z4dksxYWpGQnRydUwtMXdwOVZnU0x3MlQ5anZua3c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "29 Nov 2026"
-  },
-  {
    "title": "عام / أمطار على المدينة المنورة",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ka0NIYTVDUlFNamdzeEQ3YmJJbHFjRG5ybm1uOFloX2NNdmE2czBFZHQ2bktsUDh4RmlJc0UyODVrbUtRRmNuVnhR?oc=5",
    "source": "وكالة الأنباء السعودية",
    "date": "01 Dec 2026"
+  },
+  {
+   "title": "بيئي / أمطار على منطقة تبوك",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE42UVNxYUtXeXRjaC1XWTBmV19FekZLdU1WUW1jaDkyd2Z4dksxYWpGQnRydUwtMXdwOVZnU0x3MlQ5anZua3c?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "29 Nov 2026"
   },
   {
    "title": "بيئي / أمطار على منطقة حائل",
@@ -51,5 +51,5 @@
  ],
  "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
  "ok": true,
- "updated": "2026-12-01 08:23"
+ "updated": "2026-12-01 09:15"
 }
