@@ -74,9 +74,9 @@
    "chance": 100,
    "news": "",
    "price": 6.2,
-   "form": "2.2",
+   "form": "2.5",
    "sel": "42.8",
-   "pts": 63,
+   "pts": 64,
    "fx": [
     {
      "gw": 14,
@@ -128,9 +128,9 @@
    "chance": 100,
    "news": "",
    "price": 5.5,
-   "form": "1.2",
+   "form": "1.5",
    "sel": "17.9",
-   "pts": 49,
+   "pts": 50,
    "fx": [
     {
      "gw": 14,
@@ -155,9 +155,9 @@
    "chance": null,
    "news": "",
    "price": 5.6,
-   "form": "2.2",
+   "form": "2.5",
    "sel": "51.4",
-   "pts": 78,
+   "pts": 79,
    "fx": [
     {
      "gw": 14,
@@ -209,9 +209,9 @@
    "chance": 100,
    "news": "",
    "price": 11.6,
-   "form": "4.0",
+   "form": "4.2",
    "sel": "19.2",
-   "pts": 51,
+   "pts": 52,
    "fx": [
     {
      "gw": 14,
@@ -237,7 +237,7 @@
    "news": "",
    "price": 7.7,
    "form": "1.0",
-   "sel": "14.0",
+   "sel": "13.9",
    "pts": 48,
    "fx": [
     {
@@ -263,9 +263,9 @@
    "chance": null,
    "news": "",
    "price": 8.2,
-   "form": "2.2",
+   "form": "2.8",
    "sel": "52.5",
-   "pts": 59,
+   "pts": 61,
    "fx": [
     {
      "gw": 14,
@@ -290,9 +290,9 @@
    "chance": null,
    "news": "",
    "price": 6.4,
-   "form": "4.0",
+   "form": "4.2",
    "sel": "49.0",
-   "pts": 76,
+   "pts": 77,
    "fx": [
     {
      "gw": 14,
@@ -317,9 +317,9 @@
    "chance": 100,
    "news": "",
    "price": 15.7,
-   "form": "3.2",
+   "form": "5.2",
    "sel": "76.0",
-   "pts": 81,
+   "pts": 89,
    "fx": [
     {
      "gw": 14,
@@ -345,7 +345,7 @@
    "news": "Thigh injury - Unknown return date",
    "price": 7.5,
    "form": "0.0",
-   "sel": "24.8",
+   "sel": "24.7",
    "pts": 47,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-02 22:23"
+ "updated": "2026-12-02 23:24"
 }
