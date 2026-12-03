@@ -65,30 +65,30 @@
    "name": "CRY @ CHE",
    "home": "Chelsea",
    "away": "Crystal Palace",
-   "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "HT"
+   "hs": "2",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T19:30Z",
    "name": "NFO @ HUL",
    "home": "Hull City",
    "away": "Nottingham Forest",
-   "hs": "0",
+   "hs": "1",
    "as": "1",
-   "state": "in",
-   "detail": "45'+10'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T19:30Z",
    "name": "SUN @ LIV",
    "home": "Liverpool",
    "away": "Sunderland",
-   "hs": "1",
+   "hs": "2",
    "as": "1",
-   "state": "in",
-   "detail": "HT"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T19:30Z",
@@ -97,8 +97,8 @@
    "away": "Leeds United",
    "hs": "2",
    "as": "0",
-   "state": "in",
-   "detail": "HT"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T20:15Z",
@@ -107,78 +107,78 @@
    "away": "Brighton & Hove Albion",
    "hs": "0",
    "as": "0",
-   "state": "in",
-   "detail": "10'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T20:15Z",
    "name": "EVE @ AVL",
    "home": "Aston Villa",
    "away": "Everton",
-   "hs": "0",
+   "hs": "2",
    "as": "1",
-   "state": "in",
-   "detail": "9'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T20:15Z",
    "name": "ARS @ BRE",
    "home": "Brentford",
    "away": "Arsenal",
-   "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "10'"
+   "hs": "1",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-02T20:15Z",
    "name": "MAN @ NEW",
    "home": "Newcastle United",
    "away": "Manchester United",
-   "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "10'"
+   "hs": "2",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
   {
    "team": "Arsenal",
-   "gamesPlayed": "12",
-   "points": "29",
+   "gamesPlayed": "13",
+   "points": "30",
    "rank": "1"
   },
   {
    "team": "Manchester City",
-   "gamesPlayed": "12",
-   "points": "23",
+   "gamesPlayed": "13",
+   "points": "26",
    "rank": "2"
   },
   {
-   "team": "Brighton & Hove Albion",
-   "gamesPlayed": "12",
-   "points": "22",
+   "team": "Liverpool",
+   "gamesPlayed": "13",
+   "points": "25",
    "rank": "3"
   },
   {
-   "team": "Liverpool",
-   "gamesPlayed": "12",
-   "points": "22",
+   "team": "Brighton & Hove Albion",
+   "gamesPlayed": "13",
+   "points": "23",
    "rank": "4"
   },
   {
    "team": "AFC Bournemouth",
-   "gamesPlayed": "12",
-   "points": "21",
+   "gamesPlayed": "13",
+   "points": "22",
    "rank": "5"
   },
   {
    "team": "Brentford",
-   "gamesPlayed": "12",
-   "points": "20",
+   "gamesPlayed": "13",
+   "points": "21",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-02 23:24"
+ "updated": "2026-12-03 07:24"
 }
