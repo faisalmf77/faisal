@@ -12,31 +12,31 @@
   {
    "sym": "GC=F",
    "name": "Gold Feb 27",
-   "price": 3690.3,
-   "chg": 1.73,
+   "price": 3676.7,
+   "chg": -0.08,
    "cur": "USD",
-   "time": "12-03 07:14",
+   "time": "12-03 08:12",
    "label": "الذهب (أونصة)"
   },
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 92.52,
-   "chg": -2.39,
+   "price": 92.36,
+   "chg": -3.12,
    "cur": "USD",
-   "time": "12-03 07:06",
+   "time": "12-03 08:01",
    "label": "برنت"
   },
   {
    "sym": "SAR=X",
    "name": "USD/SAR",
-   "price": 3.7525,
+   "price": 3.7527,
    "chg": null,
    "cur": "SAR",
-   "time": "12-03 07:13",
+   "time": "12-03 08:22",
    "label": "الدولار/ريال"
   }
  ],
  "ok": true,
- "updated": "2026-12-03 07:24"
+ "updated": "2026-12-03 08:23"
 }
