@@ -47,15 +47,15 @@
    "rank": "3"
   },
   {
-   "team": "Al Ittihad",
-   "gamesPlayed": "13",
-   "points": "28",
+   "team": "Al Ahli",
+   "gamesPlayed": "14",
+   "points": "30",
    "rank": "4"
   },
   {
-   "team": "Al Ahli",
+   "team": "Al Ittihad",
    "gamesPlayed": "13",
-   "points": "27",
+   "points": "28",
    "rank": "5"
   }
  ],
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-04 19:22"
+ "updated": "2026-12-04 20:16"
 }
