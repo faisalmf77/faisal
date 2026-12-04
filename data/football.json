@@ -1,12 +1,12 @@
 {
  "nassr": {
   "last": {
-   "date": "2026-11-28T12:15Z",
-   "name": "NSR @ HAZ",
-   "home": "Al Hazem",
-   "away": "Al Nassr",
-   "hs": "0",
-   "as": "1",
+   "date": "2026-12-04T17:30Z",
+   "name": "QAD @ NSR",
+   "home": "Al Nassr",
+   "away": "Al Qadsiah",
+   "hs": "1",
+   "as": "0",
    "state": "post",
    "detail": "FT"
   },
@@ -22,9 +22,9 @@
   },
   "pos": {
    "team": "Al Nassr",
-   "gamesPlayed": "13",
-   "points": "31",
-   "rank": "3"
+   "gamesPlayed": "14",
+   "points": "34",
+   "rank": "2"
   }
  },
  "ksaTop": [
@@ -35,14 +35,14 @@
    "rank": "1"
   },
   {
-   "team": "Al Qadsiah",
-   "gamesPlayed": "13",
-   "points": "31",
+   "team": "Al Nassr",
+   "gamesPlayed": "14",
+   "points": "34",
    "rank": "2"
   },
   {
-   "team": "Al Nassr",
-   "gamesPlayed": "13",
+   "team": "Al Qadsiah",
+   "gamesPlayed": "14",
    "points": "31",
    "rank": "3"
   },
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-04 22:18"
+ "updated": "2026-12-04 23:19"
 }
