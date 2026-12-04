@@ -11,14 +11,14 @@
    "detail": "FT"
   },
   "next": {
-   "date": "2026-12-04T17:30Z",
-   "name": "QAD @ NSR",
+   "date": "2026-12-12T17:30Z",
+   "name": "SHA @ NSR",
    "home": "Al Nassr",
-   "away": "Al Qadsiah",
+   "away": "Al Shabab",
    "hs": {},
    "as": {},
    "state": "pre",
-   "detail": "12/4 - 12:30 PM EST"
+   "detail": "12/12 - 12:30 PM EST"
   },
   "pos": {
    "team": "Al Nassr",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-04 20:16"
+ "updated": "2026-12-04 21:22"
 }
