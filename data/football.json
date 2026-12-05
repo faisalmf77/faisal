@@ -65,10 +65,10 @@
    "name": "LIV @ CHE",
    "home": "Chelsea",
    "away": "Liverpool",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "HT"
   },
   {
    "date": "2026-12-05T15:00Z",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-05 15:15"
+ "updated": "2026-12-05 16:20"
 }

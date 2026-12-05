@@ -263,9 +263,9 @@
    "chance": null,
    "news": "",
    "price": 8.1,
-   "form": "2.2",
+   "form": "2.4",
    "sel": "45.1",
-   "pts": 61,
+   "pts": 62,
    "fx": [
     {
      "gw": 15,
@@ -345,7 +345,7 @@
    "news": "Thigh injury - Unknown return date",
    "price": 7.5,
    "form": "0.0",
-   "sel": "23.9",
+   "sel": "23.8",
    "pts": 47,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-05 15:15"
+ "updated": "2026-12-05 16:20"
 }
