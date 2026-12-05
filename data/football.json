@@ -117,8 +117,8 @@
    "away": "Brighton & Hove Albion",
    "hs": "0",
    "as": "0",
-   "state": "in",
-   "detail": "90'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-05T20:00Z",
@@ -127,8 +127,8 @@
    "away": "Manchester City",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "16'"
   }
  ],
  "plTop": [
@@ -152,8 +152,8 @@
   },
   {
    "team": "Brighton & Hove Albion",
-   "gamesPlayed": "13",
-   "points": "23",
+   "gamesPlayed": "14",
+   "points": "24",
    "rank": "4"
   },
   {
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-05 22:17"
+ "updated": "2026-12-05 23:16"
 }
