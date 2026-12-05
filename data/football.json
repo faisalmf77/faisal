@@ -106,9 +106,9 @@
    "home": "Manchester United",
    "away": "Coventry City",
    "hs": "3",
-   "as": "0",
+   "as": "1",
    "state": "in",
-   "detail": "45'+2'"
+   "detail": "79'"
   },
   {
    "date": "2026-12-05T17:30Z",
@@ -117,8 +117,8 @@
    "away": "Brighton & Hove Albion",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "45'+1'"
   },
   {
    "date": "2026-12-05T20:00Z",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-05 20:24"
+ "updated": "2026-12-05 21:16"
 }
