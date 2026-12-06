@@ -3,10 +3,10 @@
   {
    "sym": "^TASI.SR",
    "name": "Tadawul All Shares Index",
-   "price": 10184.27,
-   "chg": -0.39,
+   "price": 10193.48,
+   "chg": -0.3,
    "cur": "SAR",
-   "time": "12-06 14:09",
+   "time": "12-06 14:59",
    "label": "تاسي"
   },
   {
@@ -38,5 +38,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-06 14:24"
+ "updated": "2026-12-06 15:16"
 }
