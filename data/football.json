@@ -61,74 +61,34 @@
  ],
  "pl": [
   {
-   "date": "2026-12-05T12:30Z",
-   "name": "LIV @ CHE",
-   "home": "Chelsea",
-   "away": "Liverpool",
-   "hs": "3",
-   "as": "0",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-05T15:00Z",
-   "name": "HUL @ BOU",
-   "home": "AFC Bournemouth",
-   "away": "Hull City",
-   "hs": "0",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-05T15:00Z",
-   "name": "CRY @ AVL",
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "hs": "3",
-   "as": "3",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-05T15:00Z",
-   "name": "IPS @ LEE",
-   "home": "Leeds United",
-   "away": "Ipswich Town",
-   "hs": "2",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-05T16:35Z",
-   "name": "COV @ MAN",
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "hs": "3",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-05T17:30Z",
-   "name": "BHA @ NFO",
-   "home": "Nottingham Forest",
-   "away": "Brighton & Hove Albion",
+   "date": "2026-12-06T14:00Z",
+   "name": "FUL @ EVE",
+   "home": "Everton",
+   "away": "Fulham",
    "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
   },
   {
-   "date": "2026-12-05T20:00Z",
-   "name": "MNC @ BRE",
-   "home": "Brentford",
-   "away": "Manchester City",
-   "hs": "1",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
+   "date": "2026-12-06T14:00Z",
+   "name": "SUN @ NEW",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-06T16:30Z",
+   "name": "ARS @ TOT",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -170,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-06 10:24"
+ "updated": "2026-12-06 11:24"
 }
