@@ -65,10 +65,10 @@
    "name": "FUL @ EVE",
    "home": "Everton",
    "away": "Fulham",
-   "hs": "1",
-   "as": "1",
-   "state": "in",
-   "detail": "62'"
+   "hs": "2",
+   "as": "2",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-06T14:00Z",
@@ -77,8 +77,8 @@
    "away": "Sunderland",
    "hs": "0",
    "as": "1",
-   "state": "in",
-   "detail": "56'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-06T16:30Z",
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-06 18:20"
+ "updated": "2026-12-06 19:22"
 }
