@@ -85,10 +85,10 @@
    "name": "ARS @ TOT",
    "home": "Tottenham Hotspur",
    "away": "Arsenal",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "HT"
   }
  ],
  "plTop": [
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-06 19:22"
+ "updated": "2026-12-06 20:21"
 }
