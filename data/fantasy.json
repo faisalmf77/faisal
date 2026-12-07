@@ -6,11 +6,6 @@
  },
  "events": [
   {
-   "id": 14,
-   "name": "Gameweek 14",
-   "deadline": "2026-12-05T11:00:00Z"
-  },
-  {
    "id": 15,
    "name": "Gameweek 15",
    "deadline": "2026-12-12T13:30:00Z"
@@ -64,6 +59,11 @@
    "id": 25,
    "name": "Gameweek 25",
    "deadline": "2027-02-10T18:30:00Z"
+  },
+  {
+   "id": 26,
+   "name": "Gameweek 26",
+   "deadline": "2027-02-20T13:30:00Z"
   }
  ],
  "players": {
@@ -75,7 +75,7 @@
    "news": "",
    "price": 6.2,
    "form": "2.8",
-   "sel": "42.8",
+   "sel": "42.7",
    "pts": 68,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-07 14:21"
+ "updated": "2026-12-07 15:21"
 }
