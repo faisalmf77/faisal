@@ -1,55 +1,5 @@
 {
- "items": [
-  {
-   "title": "سياحة وترفيه / أمير منطقة حائل يفتتح فندق \"جراند زون\"",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBtdm4yWW1valpFWkxTQ25hYWpwMklBWGxwSDBoUDg5dHFzZXIxY1NhdURsalNzWl84Vkp5NHE0WmFGNGUwRlE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "07 Dec 2026"
-  },
-  {
-   "title": "ثقافي / جبال الطوال شمال حائل.. نقوش ثمودية وفنون صخرية توثق تعاقب الحضارات",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJN1BZajAxdkVLRWJOU2FPQzRyTVFLZGw0WFNyNk9aMm44Uk1VbU1uemVUVXBiQ2owTGNHTkdZaV9QN1JUZk9rRDln?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "08 Dec 2026"
-  },
-  {
-   "title": "رياضي / انطلاق منافسات بطولة مكة للشطرنج",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jQkZSWm9pZFAxQko3WGhXR0stX1ZRZW9ZblRqellBYXlSZDAtZmVNaTRVQ0NJa0ZwSjlVbTl6WWh2TW9iN1E?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "07 Dec 2026"
-  },
-  {
-   "title": "عام / صدور موافقة خادم الحرمين الشريفين على منح وسام الملك عبدالعزيز من الدرجة الثالثة لـ400 مواطن ومواطنة لتبرع كل منهم بأحد أعضائه الرئيسة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54cndxYm9ITnFEWk1TaTZMSU1YN1FoSzIwVzgtc3g1TTltT3RqdXE0cnZ5YzlxdWxpU2d4dzBCSzlFY2xQX2c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "07 Dec 2026"
-  },
-  {
-   "title": "بيئي / ظلال الشتاء تُبرز ملامح الطبيعة في الحدود الشمالية",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zeWtadWxITXcyNzZya3JJeFY0c3p5ZHl6QllyMHFpazBVMHZsdWdlTDRRUlY5QUhIbnhLaW8zUXh1dm1XMFVJNTdR?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "06 Dec 2026"
-  },
-  {
-   "title": "عام / رئيس جمهورية الشيشان يؤدي مناسك العمرة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ndU5QdDZNWFRmX2dwTkxCX29hb1lTSXF3VDVYdWE1UGM5TUNjUkNfQ09nMmNTRnNseUNXd1VHWHR3bGpfQVE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "07 Dec 2026"
-  },
-  {
-   "title": "رياضي / الهلال يُتوّج بطلًا لدوري السيدات للريشة الطائرة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JeWM0YlRTQ1dyeS1lb2hUR0hFRktzTVNaV2U0NDhtRzdyMnRQTHJkTWQ5S2gzLTB1SXBjaDJPMHBSTFNUQUE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "06 Dec 2026"
-  },
-  {
-   "title": "عام / أمير الجوف يطّلع على منجزات صندوق تنمية الموارد البشرية بالمنطقة خلال الجلسة الأسبوعية للمواطنين",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LRnJhc3g5SlNuVTdoVDZUU29EeXBUYWp1UjRnQTZoX0ZnWi1zTG9JbkFPVDNPYU5DMU9obUFic0NQZVpzRlE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "08 Dec 2026"
-  }
- ],
- "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
- "ok": true,
- "updated": "2026-12-08 20:22"
+ "ok": false,
+ "error": "HTTP Error 429: Too Many Requests",
+ "updated": "2026-12-08 21:16"
 }
