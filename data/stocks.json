@@ -24,7 +24,7 @@
    "price": 0.0237,
    "chg": 18.5,
    "cur": "USD",
-   "time": "12-08 23:59",
+   "time": "12-09 16:28",
    "label": "Datavault AI Inc."
   },
   {
@@ -39,10 +39,10 @@
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 88.67,
-   "chg": -2.29,
+   "price": 88.72,
+   "chg": -2.24,
    "cur": "USD",
-   "time": "12-09 16:09",
+   "time": "12-09 17:14",
    "label": "برنت"
   },
   {
@@ -92,5 +92,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-09 16:19"
+ "updated": "2026-12-09 17:25"
 }
