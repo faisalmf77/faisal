@@ -61,34 +61,44 @@
  ],
  "pl": [
   {
-   "date": "2026-12-06T14:00Z",
-   "name": "FUL @ EVE",
-   "home": "Everton",
-   "away": "Fulham",
-   "hs": "2",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-06T14:00Z",
-   "name": "SUN @ NEW",
-   "home": "Newcastle United",
-   "away": "Sunderland",
+   "date": "2026-12-12T15:00Z",
+   "name": "BRE @ FUL",
+   "home": "Fulham",
+   "away": "Brentford",
    "hs": "0",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   },
   {
-   "date": "2026-12-06T16:30Z",
-   "name": "ARS @ TOT",
-   "home": "Tottenham Hotspur",
-   "away": "Arsenal",
-   "hs": "1",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
+   "date": "2026-12-12T15:00Z",
+   "name": "NEW @ IPS",
+   "home": "Ipswich Town",
+   "away": "Newcastle United",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-12T15:00Z",
+   "name": "LEE @ LIV",
+   "home": "Liverpool",
+   "away": "Leeds United",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-12T17:30Z",
+   "name": "CHE @ MNC",
+   "home": "Manchester City",
+   "away": "Chelsea",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -130,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-09 07:22"
+ "updated": "2026-12-09 08:16"
 }
