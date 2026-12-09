@@ -1,28 +1,22 @@
 {
  "items": [
   {
-   "title": "عام / مصدر مسؤول في وزارة الطاقة: تعرض محطة الغاز الأهلية في خميس مشيط للاستهداف مع استمرار تقديم الخدمات",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DX1RyX1RIa1lkUDZsang1aDhqaFJWbWRPSi1YTmtfUzk5dUZjSHlCQWs4SFMwbm1WM0tjWW5hTGNDWmhuRHc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "09 Dec 2026"
-  },
-  {
    "title": "عام / صدور موافقة خادم الحرمين الشريفين على منح وسام الملك عبدالعزيز من الدرجة الثالثة لـ400 مواطن ومواطنة لتبرع كل منهم بأحد أعضائه الرئيسة",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54cndxYm9ITnFEWk1TaTZMSU1YN1FoSzIwVzgtc3g1TTltT3RqdXE0cnZ5YzlxdWxpU2d4dzBCSzlFY2xQX2c?oc=5",
    "source": "وكالة الأنباء السعودية",
    "date": "07 Dec 2026"
   },
   {
+   "title": "عام / مصدر مسؤول في وزارة الطاقة: تعرض محطة الغاز الأهلية في خميس مشيط للاستهداف مع استمرار تقديم الخدمات",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DX1RyX1RIa1lkUDZsang1aDhqaFJWbWRPSi1YTmtfUzk5dUZjSHlCQWs4SFMwbm1WM0tjWW5hTGNDWmhuRHc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "09 Dec 2026"
+  },
+  {
    "title": "ثقافي / جبال الطوال شمال حائل.. نقوش ثمودية وفنون صخرية توثق تعاقب الحضارات",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuMXYtend1OVdQOTg5M2F3ZTE3VjRpaXB1eGY1clBLWE5nYWhkSzl2c3hsdWc4cW5CVkc5YTI4Qnp3aUNsOUN2cnZn?oc=5",
    "source": "وكالة الأنباء السعودية",
    "date": "08 Dec 2026"
-  },
-  {
-   "title": "اقتصادي / غرفة جازان وأمانة المنطقة تبحثان تحديات المستثمرين وتعزيز بيئة الأعمال",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LZ21FeTRoYXNNSnNLVHlQSXZ6SWhVaDFCSUh2eWVCVzJLVEdCUk1DMHVuQ3Y1S2VtV1VVaU00X09KdGFfWlQtSWh3?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "09 Dec 2026"
   },
   {
    "title": "اجتماعي / جامعة حفر الباطن تحتفي باليوم العالمي للتطوع 2026 تحت شعار «عطاءٌ متجدد… وتنميةٌ مستدامة»",
@@ -33,6 +27,12 @@
   {
    "title": "رياضي / الأهلي السعودي يتغلّب على شباب الأهلي الإماراتي برباعية نظيفة في دوري أبطال آسيا للنخبة",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBBS1VxREZuNmZaZ2tDU1paZnhfWEJNRzN2TjZ3T1oxNmRrVUM5QW9GMmZpd19kYzMtQkdORlo4WUNEdXZld1E?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "09 Dec 2026"
+  },
+  {
+   "title": "اقتصادي / غرفة جازان وأمانة المنطقة تبحثان تحديات المستثمرين وتعزيز بيئة الأعمال",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LZ21FeTRoYXNNSnNLVHlQSXZ6SWhVaDFCSUh2eWVCVzJLVEdCUk1DMHVuQ3Y1S2VtV1VVaU00X09KdGFfWlQtSWh3?oc=5",
    "source": "وكالة الأنباء السعودية",
    "date": "09 Dec 2026"
   },
@@ -51,5 +51,5 @@
  ],
  "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
  "ok": true,
- "updated": "2026-12-09 15:17"
+ "updated": "2026-12-09 16:19"
 }
