@@ -11,14 +11,14 @@
    "detail": "FT"
   },
   "next": {
-   "date": "2026-12-12T17:30Z",
+   "date": "2026-12-12T16:00Z",
    "name": "SHA @ NSR",
    "home": "Al Nassr",
    "away": "Al Shabab",
    "hs": {},
    "as": {},
    "state": "pre",
-   "detail": "12/12 - 12:30 PM EST"
+   "detail": "12/12 - 11:00 AM EST"
   },
   "pos": {
    "team": "Al Nassr",
@@ -48,14 +48,14 @@
   },
   {
    "team": "Al Ahli",
-   "gamesPlayed": "14",
-   "points": "30",
+   "gamesPlayed": "15",
+   "points": "31",
    "rank": "4"
   },
   {
    "team": "Al Ittihad",
-   "gamesPlayed": "13",
-   "points": "28",
+   "gamesPlayed": "14",
+   "points": "29",
    "rank": "5"
   }
  ],
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-11 22:24"
+ "updated": "2026-12-11 23:16"
 }
