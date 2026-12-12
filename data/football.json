@@ -67,8 +67,8 @@
    "away": "Brentford",
    "hs": "0",
    "as": "2",
-   "state": "in",
-   "detail": "63'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-12T15:00Z",
@@ -77,8 +77,8 @@
    "away": "Newcastle United",
    "hs": "0",
    "as": "3",
-   "state": "in",
-   "detail": "67'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-12T15:00Z",
@@ -87,8 +87,8 @@
    "away": "Leeds United",
    "hs": "0",
    "as": "0",
-   "state": "in",
-   "detail": "65'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-12T17:30Z",
@@ -116,29 +116,29 @@
   },
   {
    "team": "Liverpool",
-   "gamesPlayed": "14",
-   "points": "25",
+   "gamesPlayed": "15",
+   "points": "26",
    "rank": "3"
+  },
+  {
+   "team": "Brentford",
+   "gamesPlayed": "15",
+   "points": "25",
+   "rank": "4"
   },
   {
    "team": "Brighton & Hove Albion",
    "gamesPlayed": "14",
    "points": "24",
-   "rank": "4"
-  },
-  {
-   "team": "Leeds United",
-   "gamesPlayed": "14",
-   "points": "23",
    "rank": "5"
   },
   {
-   "team": "Brentford",
-   "gamesPlayed": "14",
-   "points": "22",
+   "team": "Leeds United",
+   "gamesPlayed": "15",
+   "points": "24",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-12 19:24"
+ "updated": "2026-12-12 20:19"
 }
