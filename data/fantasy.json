@@ -237,7 +237,7 @@
    "news": "",
    "price": 7.6,
    "form": "1.6",
-   "sel": "12.8",
+   "sel": "12.7",
    "pts": 54,
    "fx": [
     {
@@ -345,7 +345,7 @@
    "news": "Thigh injury - Unknown return date",
    "price": 7.5,
    "form": "0.0",
-   "sel": "23.0",
+   "sel": "22.9",
    "pts": 47,
    "fx": [
     {
@@ -398,9 +398,9 @@
    "chance": null,
    "news": "",
    "price": 3.8,
-   "form": "1.0",
+   "form": "0.8",
    "sel": "8.6",
-   "pts": 26,
+   "pts": 25,
    "fx": [
     {
      "gw": 16,
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-12 18:15"
+ "updated": "2026-12-12 19:24"
 }

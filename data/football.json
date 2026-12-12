@@ -11,14 +11,14 @@
    "detail": "FT"
   },
   "next": {
-   "date": "2026-12-12T16:00Z",
-   "name": "SHA @ NSR",
-   "home": "Al Nassr",
-   "away": "Al Shabab",
+   "date": "2026-12-16T17:30Z",
+   "name": "NSR @ FAY",
+   "home": "Al Fayha",
+   "away": "Al Nassr",
    "hs": {},
    "as": {},
    "state": "pre",
-   "detail": "12/12 - 11:00 AM EST"
+   "detail": "12/16 - 12:30 PM EST"
   },
   "pos": {
    "team": "Al Nassr",
@@ -68,7 +68,7 @@
    "hs": "0",
    "as": "2",
    "state": "in",
-   "detail": "15'"
+   "detail": "63'"
   },
   {
    "date": "2026-12-12T15:00Z",
@@ -78,7 +78,7 @@
    "hs": "0",
    "as": "3",
    "state": "in",
-   "detail": "15'"
+   "detail": "67'"
   },
   {
    "date": "2026-12-12T15:00Z",
@@ -88,7 +88,7 @@
    "hs": "0",
    "as": "0",
    "state": "in",
-   "detail": "15'"
+   "detail": "65'"
   },
   {
    "date": "2026-12-12T17:30Z",
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-12 18:15"
+ "updated": "2026-12-12 19:24"
 }
