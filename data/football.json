@@ -97,8 +97,8 @@
    "away": "Chelsea",
    "hs": "3",
    "as": "3",
-   "state": "in",
-   "detail": "86'"
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
@@ -110,8 +110,8 @@
   },
   {
    "team": "Manchester City",
-   "gamesPlayed": "14",
-   "points": "27",
+   "gamesPlayed": "15",
+   "points": "28",
    "rank": "2"
   },
   {
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-12 22:19"
+ "updated": "2026-12-12 23:20"
 }
