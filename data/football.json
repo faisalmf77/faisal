@@ -65,10 +65,10 @@
    "name": "BOU @ ARS",
    "home": "Arsenal",
    "away": "AFC Bournemouth",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "16'"
   },
   {
    "date": "2026-12-13T14:00Z",
@@ -77,18 +77,18 @@
    "away": "Everton",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "16'"
   },
   {
    "date": "2026-12-13T14:00Z",
    "name": "NFO @ SUN",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "15'"
   },
   {
    "date": "2026-12-13T16:30Z",
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-13 16:24"
+ "updated": "2026-12-13 17:15"
 }
