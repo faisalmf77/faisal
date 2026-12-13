@@ -96,9 +96,9 @@
    "home": "Coventry City",
    "away": "Aston Villa",
    "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "as": "2",
+   "state": "in",
+   "detail": "HT"
   },
   {
    "date": "2026-12-13T19:00Z",
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-13 19:17"
+ "updated": "2026-12-13 20:22"
 }
