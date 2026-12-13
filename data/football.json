@@ -97,8 +97,8 @@
    "away": "Aston Villa",
    "hs": "0",
    "as": "6",
-   "state": "in",
-   "detail": "89'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-13T19:00Z",
@@ -107,8 +107,8 @@
    "away": "Manchester United",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "18'"
   }
  ],
  "plTop": [
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-13 21:21"
+ "updated": "2026-12-13 22:18"
 }
