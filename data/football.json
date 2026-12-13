@@ -65,10 +65,10 @@
    "name": "BOU @ ARS",
    "home": "Arsenal",
    "away": "AFC Bournemouth",
-   "hs": "3",
+   "hs": "4",
    "as": "1",
-   "state": "in",
-   "detail": "65'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-13T14:00Z",
@@ -76,9 +76,9 @@
    "home": "Brighton & Hove Albion",
    "away": "Everton",
    "hs": "2",
-   "as": "0",
-   "state": "in",
-   "detail": "63'"
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-13T14:00Z",
@@ -87,8 +87,8 @@
    "away": "Nottingham Forest",
    "hs": "2",
    "as": "2",
-   "state": "in",
-   "detail": "63'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-13T16:30Z",
@@ -114,8 +114,8 @@
  "plTop": [
   {
    "team": "Arsenal",
-   "gamesPlayed": "14",
-   "points": "31",
+   "gamesPlayed": "15",
+   "points": "34",
    "rank": "1"
   },
   {
@@ -125,21 +125,21 @@
    "rank": "2"
   },
   {
+   "team": "Brighton & Hove Albion",
+   "gamesPlayed": "15",
+   "points": "27",
+   "rank": "3"
+  },
+  {
    "team": "Liverpool",
    "gamesPlayed": "15",
    "points": "26",
-   "rank": "3"
+   "rank": "4"
   },
   {
    "team": "Brentford",
    "gamesPlayed": "15",
    "points": "25",
-   "rank": "4"
-  },
-  {
-   "team": "Brighton & Hove Albion",
-   "gamesPlayed": "14",
-   "points": "24",
    "rank": "5"
   },
   {
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-13 18:22"
+ "updated": "2026-12-13 19:17"
 }
