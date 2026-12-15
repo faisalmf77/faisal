@@ -3,46 +3,46 @@
   {
    "sym": "ASTI",
    "name": "Ascent Solar Technologies, Inc",
-   "price": 0.7002,
-   "chg": -1.66,
+   "price": 0.701,
+   "chg": -1.54,
    "cur": "USD",
-   "time": "12-15 19:25",
+   "time": "12-15 20:17",
    "label": "Ascent Solar Technologies, Inc"
   },
   {
    "sym": "OLB",
    "name": "The OLB Group, Inc.",
-   "price": 0.1104,
-   "chg": -0.18,
+   "price": 0.1199,
+   "chg": 8.41,
    "cur": "USD",
-   "time": "12-15 19:25",
+   "time": "12-15 20:19",
    "label": "The OLB Group, Inc."
   },
   {
    "sym": "DVLT",
    "name": "Datavault AI Inc.",
-   "price": 0.0191,
-   "chg": -4.5,
+   "price": 0.0198,
+   "chg": -1.0,
    "cur": "USD",
-   "time": "12-15 19:06",
+   "time": "12-15 19:55",
    "label": "Datavault AI Inc."
   },
   {
    "sym": "FIG",
    "name": "Figma, Inc.",
-   "price": 14.635,
-   "chg": -2.69,
+   "price": 14.495,
+   "chg": -3.62,
    "cur": "USD",
-   "time": "12-15 19:25",
+   "time": "12-15 20:19",
    "label": "Figma, Inc."
   },
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 81.86,
-   "chg": -3.44,
+   "price": 81.53,
+   "chg": -3.83,
    "cur": "USD",
-   "time": "12-15 19:15",
+   "time": "12-15 20:09",
    "label": "برنت"
   },
   {
@@ -57,10 +57,10 @@
   {
    "sym": "SOUN",
    "name": "SoundHound AI, Inc.",
-   "price": 2.425,
-   "chg": -1.42,
+   "price": 2.39,
+   "chg": -2.85,
    "cur": "USD",
-   "time": "12-15 19:25",
+   "time": "12-15 20:19",
    "label": "SoundHound AI, Inc."
   },
   {
@@ -84,13 +84,13 @@
   {
    "sym": "ARKK",
    "name": "ARK Innovation ETF",
-   "price": 70.38,
-   "chg": 1.82,
+   "price": 69.86,
+   "chg": 1.07,
    "cur": "USD",
-   "time": "12-15 19:25",
+   "time": "12-15 20:19",
    "label": "ARK Innovation ETF"
   }
  ],
  "ok": true,
- "updated": "2026-12-15 19:25"
+ "updated": "2026-12-15 20:19"
 }

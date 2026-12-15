@@ -24,7 +24,7 @@
    "team": "Al Nassr",
    "gamesPlayed": "15",
    "points": "37",
-   "rank": "2"
+   "rank": "3"
   }
  },
  "ksaTop": [
@@ -35,15 +35,15 @@
    "rank": "1"
   },
   {
-   "team": "Al Nassr",
-   "gamesPlayed": "15",
+   "team": "Al Qadsiah",
+   "gamesPlayed": "16",
    "points": "37",
    "rank": "2"
   },
   {
-   "team": "Al Qadsiah",
+   "team": "Al Nassr",
    "gamesPlayed": "15",
-   "points": "34",
+   "points": "37",
    "rank": "3"
   },
   {
@@ -110,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-15 19:25"
+ "updated": "2026-12-15 20:19"
 }
