@@ -11,14 +11,14 @@
    "detail": "FT"
   },
   "next": {
-   "date": "2026-12-16T17:30Z",
+   "date": "2026-12-16T16:00Z",
    "name": "NSR @ FAY",
    "home": "Al Fayha",
    "away": "Al Nassr",
    "hs": {},
    "as": {},
    "state": "pre",
-   "detail": "12/16 - 12:30 PM EST"
+   "detail": "12/16 - 11:00 AM EST"
   },
   "pos": {
    "team": "Al Nassr",
@@ -65,10 +65,10 @@
    "name": "TOT @ HUL",
    "home": "Hull City",
    "away": "Tottenham Hotspur",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
-   "state": "in",
-   "detail": "17'"
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
@@ -103,12 +103,12 @@
    "rank": "5"
   },
   {
-   "team": "Leeds United",
+   "team": "Hull City",
    "gamesPlayed": "15",
    "points": "24",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-14 23:17"
+ "updated": "2026-12-15 07:24"
 }
