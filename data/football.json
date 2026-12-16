@@ -61,14 +61,54 @@
  ],
  "pl": [
   {
-   "date": "2026-12-14T20:00Z",
-   "name": "TOT @ HUL",
-   "home": "Hull City",
-   "away": "Tottenham Hotspur",
-   "hs": "2",
+   "date": "2026-12-19T12:30Z",
+   "name": "NEW @ BRE",
+   "home": "Brentford",
+   "away": "Newcastle United",
+   "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-19T15:00Z",
+   "name": "COV @ BOU",
+   "home": "AFC Bournemouth",
+   "away": "Coventry City",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-19T15:00Z",
+   "name": "FUL @ LEE",
+   "home": "Leeds United",
+   "away": "Fulham",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-19T15:00Z",
+   "name": "HUL @ MNC",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-19T17:30Z",
+   "name": "TOT @ LIV",
+   "home": "Liverpool",
+   "away": "Tottenham Hotspur",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -110,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-16 07:22"
+ "updated": "2026-12-16 08:15"
 }
