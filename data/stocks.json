@@ -39,19 +39,19 @@
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 83.0,
-   "chg": -0.2,
+   "price": 83.65,
+   "chg": 0.58,
    "cur": "USD",
-   "time": "12-16 15:06",
+   "time": "12-16 16:06",
    "label": "برنت"
   },
   {
    "sym": "2222.SR",
    "name": "Saudi Arabian Oil Co.",
-   "price": 25.9,
-   "chg": -0.77,
+   "price": 25.92,
+   "chg": -0.69,
    "cur": "SAR",
-   "time": "12-16 14:59",
+   "time": "12-16 15:19",
    "label": "أرامكو"
   },
   {
@@ -66,19 +66,19 @@
   {
    "sym": "^TASI.SR",
    "name": "Tadawul All Shares Index",
-   "price": 9754.41,
-   "chg": -1.54,
+   "price": 9750.13,
+   "chg": -1.58,
    "cur": "SAR",
-   "time": "12-16 15:00",
+   "time": "12-16 15:19",
    "label": "تاسي"
   },
   {
    "sym": "1120.SR",
    "name": "Al Rajhi Bank",
-   "price": 58.45,
-   "chg": -1.18,
+   "price": 58.35,
+   "chg": -1.35,
    "cur": "SAR",
-   "time": "12-16 14:59",
+   "time": "12-16 15:19",
    "label": "الراجحي"
   },
   {
@@ -92,5 +92,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-16 15:16"
+ "updated": "2026-12-16 16:17"
 }
