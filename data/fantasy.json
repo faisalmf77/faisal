@@ -340,9 +340,9 @@
   "165": {
    "web": "João Pedro",
    "club": "CHE",
-   "status": "i",
-   "chance": 0,
-   "news": "Thigh injury - Unknown return date",
+   "status": "d",
+   "chance": 75,
+   "news": "Thigh injury - 75% chance of playing",
    "price": 7.5,
    "form": "0.0",
    "sel": "22.4",
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-17 17:23"
+ "updated": "2026-12-17 18:23"
 }
