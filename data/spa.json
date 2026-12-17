@@ -1,55 +1,5 @@
 {
- "items": [
-  {
-   "title": "عام / الهيئة الملكية لمدينة الرياض تعلن نتائج القرعة الإلكترونية لشراء 10,396 قطعة أرض سكنية في السنة الثانية لبرنامج التوازن العقاري",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5UbzZUUFNWQUxMSjBiQ1o2bENzYmU1bzM5S09qTjJOV3psaGxvSkxvTUh6NzFmTUlWTUZGLWV2bnRydGc3Nnc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "15 Dec 2026"
-  },
-  {
-   "title": "Ministry of Energy: Attack on Jazan Power Plant Cuts Electricity to Limited Number of Subscribers",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rSkZPdDBoay1yYzBNQmVIaXlEMVU4V19ORnR1Z0x2clhXSjVzSDJYS0R6MEE4RHRzVlBWbU8tc0s1ZUVDVkE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "17 Dec 2026"
-  },
-  {
-   "title": "SPA Images Offer a Closer Look at the Supermoon’s Surface",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwejlOMzYtTThkaHBRMnpod1l2NV9nQzNSd3JLRWJGTW9DdWE2X0RrMmREenpxaFNPNkU1S0pVaWdQU25xTDNNUEVibHFEdXdneUhLOVJQdjRORGczZlJJZE0tX1VVTWNLbnc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "17 Dec 2026"
-  },
-  {
-   "title": "اقتصادي / مصدر مسؤول في وزارة الطاقة: اعتداء بمقذوف جوي معادٍ على مصفاة جازان يسفر عن وفاة أحد العاملين وإصابة آخرين",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oblI2aEJxT3pSWGlQbmpuWDNGNzgyNEp4MU91OG9tTWtFMkNYTF9RYUo2OUhka0VxNHppUEV5RDZpeE1FeXJlUXVLQ1RBcWplc3B1em92M1MyTlRLRVpOaUVQUWd6a3lJdXBxNjFaSlhwYVYtdG13bEtZZ0ZrUQ?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "17 Dec 2026"
-  },
-  {
-   "title": "رياضي / الاتحاد يتغلّب على الرياض بهدفين دون رد في دوري المحترفين",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9wQVhiZDlaRUs3ZHUyQ3FqcmdQeW1xd1FmWk85RmhUck05Q3NNY1BMTXRnaXgwclZRZEtWRjRoUDg?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "17 Dec 2026"
-  },
-  {
-   "title": "Qiblatain Mosque Expansion Enhances Visitor Experience during Umrah Season",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12dFlmTFpTbDhFRjVlSUdDbldsbHd0YW9sc08zb0l4Q3QtTm0wMVhZN3Nrdi1zLUFtR1E3WnNOeS1XR19RQ0E?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "16 Dec 2026"
-  },
-  {
-   "title": "عام / نائب أمير القصيم يستقبل مدير الدفاع المدني السابق بالمنطقة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOcm9IdWZUUXhwcUdVNFNUc1MxbVA3dzNGUFRtT3ZoVWg0Q21WQ3pWRGlmbEVxbjRsNkNhOHc0VFlsR29OekE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "16 Dec 2026"
-  },
-  {
-   "title": "Sukkari Dates Draw Strong Demand at 2026 Buraidah Dates Carnival",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzT2RicWhfMENud1lCaEJmN1kxUWk3ZVJ5c0RZNGJYTU9Xd1lEV1dVQlg2ZTdnRFZfUVB1RW4wX1ZiLVNnLXkxOFdiR2dtUzV5SEpBMWllQXlnSzBEZzdMQ1AwT2Z1bFpvc2c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "16 Dec 2026"
-  }
- ],
- "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
- "ok": true,
- "updated": "2026-12-17 20:23"
+ "ok": false,
+ "error": "HTTP Error 429: Too Many Requests",
+ "updated": "2026-12-17 21:21"
 }
