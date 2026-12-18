@@ -39,10 +39,10 @@
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 87.2,
-   "chg": -2.74,
+   "price": 86.89,
+   "chg": -3.09,
    "cur": "USD",
-   "time": "12-18 13:12",
+   "time": "12-18 14:05",
    "label": "برنت"
   },
   {
@@ -92,5 +92,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-18 13:22"
+ "updated": "2026-12-18 14:15"
 }
