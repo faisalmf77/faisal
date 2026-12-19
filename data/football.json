@@ -75,10 +75,10 @@
    "name": "COV @ BOU",
    "home": "AFC Bournemouth",
    "away": "Coventry City",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "state": "in",
-   "detail": "24'"
+   "detail": "58'"
   },
   {
    "date": "2026-12-19T15:00Z",
@@ -88,17 +88,17 @@
    "hs": "0",
    "as": "0",
    "state": "in",
-   "detail": "24'"
+   "detail": "52'"
   },
   {
    "date": "2026-12-19T15:00Z",
    "name": "HUL @ MNC",
    "home": "Manchester City",
    "away": "Hull City",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "state": "in",
-   "detail": "23'"
+   "detail": "52'"
   },
   {
    "date": "2026-12-19T17:30Z",
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-19 18:24"
+ "updated": "2026-12-19 19:15"
 }
