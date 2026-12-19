@@ -67,8 +67,8 @@
    "away": "Newcastle United",
    "hs": "1",
    "as": "4",
-   "state": "in",
-   "detail": "90'+2'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-19T15:00Z",
@@ -77,8 +77,8 @@
    "away": "Coventry City",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "24'"
   },
   {
    "date": "2026-12-19T15:00Z",
@@ -87,8 +87,8 @@
    "away": "Fulham",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "24'"
   },
   {
    "date": "2026-12-19T15:00Z",
@@ -97,8 +97,8 @@
    "away": "Hull City",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "23'"
   },
   {
    "date": "2026-12-19T17:30Z",
@@ -138,17 +138,17 @@
   },
   {
    "team": "Brentford",
-   "gamesPlayed": "15",
+   "gamesPlayed": "16",
    "points": "25",
    "rank": "5"
   },
   {
-   "team": "Hull City",
-   "gamesPlayed": "15",
-   "points": "24",
+   "team": "Newcastle United",
+   "gamesPlayed": "16",
+   "points": "25",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-19 17:22"
+ "updated": "2026-12-19 18:24"
 }
