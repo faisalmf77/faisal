@@ -125,21 +125,21 @@
    "rank": "2"
   },
   {
+   "team": "Liverpool",
+   "gamesPlayed": "16",
+   "points": "29",
+   "rank": "3"
+  },
+  {
    "team": "Brighton & Hove Albion",
    "gamesPlayed": "15",
    "points": "27",
-   "rank": "3"
+   "rank": "4"
   },
   {
    "team": "Leeds United",
    "gamesPlayed": "16",
    "points": "27",
-   "rank": "4"
-  },
-  {
-   "team": "Liverpool",
-   "gamesPlayed": "15",
-   "points": "26",
    "rank": "5"
   },
   {
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-19 22:24"
+ "updated": "2026-12-19 23:15"
 }
