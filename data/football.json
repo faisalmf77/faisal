@@ -66,9 +66,9 @@
    "home": "Brentford",
    "away": "Newcastle United",
    "hs": "1",
-   "as": "1",
+   "as": "4",
    "state": "in",
-   "detail": "45'+5'"
+   "detail": "90'+2'"
   },
   {
    "date": "2026-12-19T15:00Z",
@@ -150,5 +150,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-19 16:19"
+ "updated": "2026-12-19 17:22"
 }
