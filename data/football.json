@@ -76,29 +76,29 @@
    "home": "AFC Bournemouth",
    "away": "Coventry City",
    "hs": "1",
-   "as": "0",
-   "state": "in",
-   "detail": "58'"
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-19T15:00Z",
    "name": "FUL @ LEE",
    "home": "Leeds United",
    "away": "Fulham",
-   "hs": "0",
+   "hs": "3",
    "as": "0",
-   "state": "in",
-   "detail": "52'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-19T15:00Z",
    "name": "HUL @ MNC",
    "home": "Manchester City",
    "away": "Hull City",
-   "hs": "1",
-   "as": "0",
-   "state": "in",
-   "detail": "52'"
+   "hs": "2",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-19T17:30Z",
@@ -120,8 +120,8 @@
   },
   {
    "team": "Manchester City",
-   "gamesPlayed": "15",
-   "points": "28",
+   "gamesPlayed": "16",
+   "points": "31",
    "rank": "2"
   },
   {
@@ -131,24 +131,24 @@
    "rank": "3"
   },
   {
-   "team": "Liverpool",
-   "gamesPlayed": "15",
-   "points": "26",
+   "team": "Leeds United",
+   "gamesPlayed": "16",
+   "points": "27",
    "rank": "4"
   },
   {
-   "team": "Brentford",
-   "gamesPlayed": "16",
-   "points": "25",
+   "team": "Liverpool",
+   "gamesPlayed": "15",
+   "points": "26",
    "rank": "5"
   },
   {
-   "team": "Newcastle United",
+   "team": "Brentford",
    "gamesPlayed": "16",
    "points": "25",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-19 19:15"
+ "updated": "2026-12-19 20:23"
 }
