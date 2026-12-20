@@ -95,10 +95,10 @@
    "name": "MAN @ ARS",
    "home": "Arsenal",
    "away": "Manchester United",
-   "hs": "2",
-   "as": "1",
+   "hs": "3",
+   "as": "2",
    "state": "in",
-   "detail": "HT"
+   "detail": "90'"
   }
  ],
  "plTop": [
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-20 20:21"
+ "updated": "2026-12-20 21:20"
 }
