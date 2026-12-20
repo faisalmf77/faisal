@@ -67,18 +67,18 @@
    "away": "Ipswich Town",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "18'"
   },
   {
    "date": "2026-12-20T14:00Z",
    "name": "EVE @ NFO",
    "home": "Nottingham Forest",
    "away": "Everton",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "19'"
   },
   {
    "date": "2026-12-20T14:00Z",
@@ -86,9 +86,9 @@
    "home": "Sunderland",
    "away": "Crystal Palace",
    "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "as": "1",
+   "state": "in",
+   "detail": "19'"
   },
   {
    "date": "2026-12-20T16:30Z",
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-20 16:17"
+ "updated": "2026-12-20 17:18"
 }
