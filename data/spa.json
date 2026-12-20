@@ -1,5 +1,55 @@
 {
- "ok": false,
- "error": "HTTP Error 429: Too Many Requests",
- "updated": "2026-12-20 10:15"
+ "items": [
+  {
+   "title": "سياحة وترفيه / أين توجد أكبر رحى أثري في المملكة؟",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4MEpDNnlfQXFFOW9NeGRUOGlJYVdNX2l6WGkzM2lYYzUwdE9OSUhWVnRHMWlrX3JZY1EyX1BFNHlWREFReU44OGF3?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "رياضي / أمير المنطقة الشرقية يسلّم كأس الأمير نايف بن عبدالعزيز في ميدان الفروسية بالرياض",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zaUZpeHA5MUk5ZWJNSTlXVFlDbi1Xa0dvVUI2X1F6MTBkV1o3VE5oWllCeFMzdGhvdFR6RHB3WFdOMlV0X3c?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "19 Dec 2026"
+  },
+  {
+   "title": "رياضي / الدوري السعودي للمحترفين: الدرعية يتغلب على الخليج بخماسية مقابل هدف",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9xa2ZzeEViRHd5bi11ZHZiZFRPdU5vdUFRN2ZvYlBtVFlQTEtJUFBWQV9MYVd5NTc4NW13eV93M20?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "اقتصادي / مصدرٌ مسؤولٌ في وزارة الطاقة: استهداف محطة توزيع الأحمال الكهربائية في جازان أدى إلى تأثر الخدمة الكهربائية لعدد محدود جدًا من المشتركين",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBrbktuN1hoanlfQl9vOWEzQTdGOXo0MkttZDZ3amM3UkYtOEZRVEhhUE4tYWUwMjlVczVUVGFaWFM?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "19 Dec 2026"
+  },
+  {
+   "title": "ثقافي / جدة.. هوية تُنسج من ذاكرة البحر وحكايات المكان",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiZDhhOEI4cUtobjFhdllqTUZlcEJpbzJZWXFQbDlSOVFMU2pHWnA5THpPeFNHejc1ak90eFBzTEZUcFo5U3NTZUtR?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "19 Dec 2026"
+  },
+  {
+   "title": "First Makkah Route Initiative Flight from Morocco Arrives at Madinah Airport",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NSS1YM3hWeWxzbi0xWGx4bU9hem54RkxiYUdtZExIWm40MkNGazZ0ZXdWOWxid1hPUGJ0emNrS3U5MnczU0pYTVR0cm5qLURZTk9TN2ZNWXgybnN6dVYzalp2N2hnbHE5Y2c?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "عام / خطبة الجمعة من المسجد الحرام",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwMmRSNmd4aGJfMjVGZGVuZjI1ck1JeDhvakpnNHQxeHprT3hKak9rNWlMekFJZDdUbWVTb3EtSC10bmNjYmo0YzRR?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "عام / جامعة الملك خالد تتوّج الفائزين بـ\"جائزة عسير للطاهي الشاب\"",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BTE41b0lvdlN0c19VWVd0aVpkbUFUb2I0ZTBVWVIzRTdYYUdHSEp4bkdjaWhFWmxqVVVLMXFvQkRhSnlRdWc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "18 Dec 2026"
+  }
+ ],
+ "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
+ "ok": true,
+ "updated": "2026-12-20 11:22"
 }
