@@ -97,15 +97,15 @@
    "away": "Manchester United",
    "hs": "3",
    "as": "2",
-   "state": "in",
-   "detail": "90'"
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
   {
    "team": "Arsenal",
-   "gamesPlayed": "15",
-   "points": "34",
+   "gamesPlayed": "16",
+   "points": "37",
    "rank": "1"
   },
   {
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-20 21:20"
+ "updated": "2026-12-20 22:22"
 }
