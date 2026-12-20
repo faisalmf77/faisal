@@ -154,7 +154,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "price": 5.7,
+   "price": 5.8,
    "form": "2.7",
    "sel": "54.2",
    "pts": 91,
@@ -181,7 +181,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "price": 4.1,
+   "price": 4.0,
    "form": "0.2",
    "sel": "1.1",
    "pts": 10,
@@ -316,7 +316,7 @@
    "status": "a",
    "chance": 100,
    "news": "",
-   "price": 15.8,
+   "price": 15.9,
    "form": "7.3",
    "sel": "78.6",
    "pts": 114,
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-19 23:15"
+ "updated": "2026-12-20 07:24"
 }
