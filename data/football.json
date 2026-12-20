@@ -65,30 +65,30 @@
    "name": "IPS @ BHA",
    "home": "Brighton & Hove Albion",
    "away": "Ipswich Town",
-   "hs": "2",
+   "hs": "4",
    "as": "0",
-   "state": "in",
-   "detail": "62'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-20T14:00Z",
    "name": "EVE @ NFO",
    "home": "Nottingham Forest",
    "away": "Everton",
-   "hs": "1",
-   "as": "0",
-   "state": "in",
-   "detail": "57'"
+   "hs": "2",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-20T14:00Z",
    "name": "CRY @ SUN",
    "home": "Sunderland",
    "away": "Crystal Palace",
-   "hs": "1",
+   "hs": "2",
    "as": "2",
-   "state": "in",
-   "detail": "61'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-20T16:30Z",
@@ -115,15 +115,15 @@
    "rank": "2"
   },
   {
-   "team": "Liverpool",
+   "team": "Brighton & Hove Albion",
    "gamesPlayed": "16",
-   "points": "29",
+   "points": "30",
    "rank": "3"
   },
   {
-   "team": "Brighton & Hove Albion",
-   "gamesPlayed": "15",
-   "points": "27",
+   "team": "Liverpool",
+   "gamesPlayed": "16",
+   "points": "29",
    "rank": "4"
   },
   {
@@ -140,5 +140,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-20 18:20"
+ "updated": "2026-12-20 19:23"
 }
