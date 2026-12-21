@@ -12,8 +12,8 @@
   {
    "sym": "OLB",
    "name": "The OLB Group, Inc.",
-   "price": 0.1171,
-   "chg": -15.33,
+   "price": 2.9275,
+   "chg": 2016.78,
    "cur": "USD",
    "time": "12-19 00:00",
    "label": "The OLB Group, Inc."
@@ -39,10 +39,10 @@
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 87.8,
-   "chg": -2.07,
+   "price": 88.3,
+   "chg": -1.91,
    "cur": "USD",
-   "time": "12-19 00:59",
+   "time": "12-21 07:09",
    "label": "برنت"
   },
   {
@@ -92,5 +92,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-20 23:20"
+ "updated": "2026-12-21 07:19"
 }
