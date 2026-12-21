@@ -61,44 +61,14 @@
  ],
  "pl": [
   {
-   "date": "2026-12-20T14:00Z",
-   "name": "IPS @ BHA",
-   "home": "Brighton & Hove Albion",
-   "away": "Ipswich Town",
-   "hs": "4",
+   "date": "2026-12-21T20:00Z",
+   "name": "AVL @ CHE",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-20T14:00Z",
-   "name": "EVE @ NFO",
-   "home": "Nottingham Forest",
-   "away": "Everton",
-   "hs": "2",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-20T14:00Z",
-   "name": "CRY @ SUN",
-   "home": "Sunderland",
-   "away": "Crystal Palace",
-   "hs": "2",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-20T16:30Z",
-   "name": "MAN @ ARS",
-   "home": "Arsenal",
-   "away": "Manchester United",
-   "hs": "3",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -140,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-21 10:17"
+ "updated": "2026-12-21 11:20"
 }
