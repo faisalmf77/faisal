@@ -318,7 +318,7 @@
    "news": "",
    "price": 15.9,
    "form": "8.4",
-   "sel": "78.7",
+   "sel": "78.8",
    "pts": 114,
    "fx": [
     {
@@ -340,9 +340,9 @@
   "165": {
    "web": "João Pedro",
    "club": "CHE",
-   "status": "d",
-   "chance": 75,
-   "news": "Thigh injury - 75% chance of playing",
+   "status": "a",
+   "chance": 100,
+   "news": "",
    "price": 7.5,
    "form": "0.0",
    "sel": "22.7",
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-21 21:24"
+ "updated": "2026-12-21 22:21"
 }
