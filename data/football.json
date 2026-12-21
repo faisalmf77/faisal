@@ -66,9 +66,9 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "as": "1",
+   "state": "in",
+   "detail": "18'"
   }
  ],
  "plTop": [
@@ -110,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-21 22:21"
+ "updated": "2026-12-21 23:17"
 }
