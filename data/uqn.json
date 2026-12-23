@@ -1,5 +1,55 @@
 {
- "ok": false,
- "error": "HTTP Error 429: Too Many Requests",
- "updated": "2026-12-23 07:21"
+ "items": [
+  {
+   "title": "جريدة أم القرى | الجريدة الرسمية السعودية",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oakRPbUQzMnpKMDBoTHdqSFNTUGVzenROcmczeGlJdFFkdnJOQTdXZVI2b3pjcGlpNHVj?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "07 Jun 2017"
+  },
+  {
+   "title": "4002642 - تعديل المادة الثالثة عشرة من اللائحة التنفيذية لنظام الاتصالات وتقنية المعلومات",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNUnZMZUpzSGVrTHUwanlJWkxPMlEtTUs4aktHUlNOSGdmN0Q1Ym5UbUZkVFFFaU9HWGRwZ2tCRkZvU0NfUXVTR01HRnRiZ0JFZG14M0Zoek9rcmFuSUlnNHZtNHZURms?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "4002639 - لائحة العمالة المنزلية ومن في حكمهم",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZlNUSWxvTXRfeDdHUnZ3TEk2dzVZVC00Qnc5bWlPME1wUGc3d0pwRG12YnpaaWtfMHZBcEctdGZ4Y0lyeEktUEYzc0pybFJpMkhOdkUyeG1oTTRNcU12N0oyRUw1OG8?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "23125 - نظام المعاملات المدنية",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xWEJfVDFxTkxxNVplSFBxTzI5cFBmM3lhZXF2bE11LTkwRlhSWklUaHQxV2s0ejhWdW1IMHB5U3lyYlMxSUZVWjg4WEtUQjA?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "19 Jun 2023"
+  },
+  {
+   "title": "اعتماد الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1faTRUc0dwejlrMlZzaXAweThvWU5kVjdLSVhaN0RfRzdsQmJ3NHpUSV9zN0pmVU9VTkhqdnRBSkluOHlfenJOazZUN1hfTzRnRzVIcnJTQ0x0UkctYTRhMl81RzE5eW8?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "الآليات والترتيبات والإجراءات اللازمة لإنفاذ المادة الحادية عشرة من نظام إدارة الأموال المحجوزة والمصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWTJ3OHVicmVRUkJLOFhfM19WTGhZNXdWTXY5TUJxWmhlUHVMNUozZjl6OEgzVVpkXzg0cl9Za3FwVXZvcUQzUkhGTmRnN2FnSVBhYWJLUkpLRWFoSnF6bWJvakh6alU?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "18 Dec 2026"
+  },
+  {
+   "title": "4002594 - اللائحة التنفيذية لنظام التعاونيات",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05YTlNd3N3YWVfaDE2VXJDaklTU1F1TXF0LXV0RGhBZU1UT3BLSlNMTERweFBKeXlCVzh3YndHMFlLNEk3ejlVWG5MVm9uVHFfSUVQSmV5alJxZnZwdmxnZWlSLXczUTQ?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "11 Dec 2026"
+  },
+  {
+   "title": "4002590 - اللائحة التنفيذية لنظام الإيداع",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rdkh1SU5aNG5OcEdBQ1YzWGZITFF4Q2RDdXA3b3pRWnNodTBQUHVXTzJ0Mzl5RWRpblNyd2Y1YUEtd1NDelNYQzAtcFJCUEFZQ2UyVG5fbXpFU2RhRlVWbkF6S1JpVXc?oc=5",
+   "source": "جريدة أم القرى",
+   "date": "11 Dec 2026"
+  }
+ ],
+ "note": "عبر فهرس أخبار Google — uqn.gov.sa غير متاح مباشرة من الخادم",
+ "ok": true,
+ "updated": "2026-12-23 08:20"
 }
