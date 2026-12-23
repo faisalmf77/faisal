@@ -1,55 +1,5 @@
 {
- "items": [
-  {
-   "title": "سياحة وترفيه / السحب المنخفضة تزيّن سماء قصر إبراهيم الأثري ومسجد القبة التاريخي",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3MEpfenZSb1pRLTlEM091WlRkY01hNV9KMFN2YnJnMlIxeUdyaExybWhCaGV6TGg4cm1CSUp3dXdpVjNnM2RQTGln?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  },
-  {
-   "title": "رياضي / الأمير فهد بن جلوي يكرّم أبطال ألعاب القوى البارالمبية للموسم الرياضي 2026",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51YnRxNmFRR1A2MXd6OHNEVzR3eXFFOU9lQ1JMbm9kVGdtQkJMeTc3TENNQ1ZVMFQ1U1FQdGQ4RDlWN2dVcHc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  },
-  {
-   "title": "اقتصادي / أمير الجوف يلتقي المواطنين ويطلع على مشروعات منظومة الكهرباء بالمنطقة",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5kSzNRM2UyaDVpZ1I1M1pqRHZNMWNELWlFNnhBMm1vY0lBUTdkOUpITGxfMnhVNE1ibWgwaENyNGs?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  },
-  {
-   "title": "اقتصادي / أمير الجوف يرأس اجتماع اللجنة التنفيذية للإسكان التنموي بالمنطقة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SWGItOTlNV2t3b3dFWkg4NFBXVGxDUHNTcEN0dzR4N01GbGE1SXVQX3BOUHNybTFLcURoclpEZkdqNjg3U2c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  },
-  {
-   "title": "سياسي / سمو ولي العهد يرأس جلسة مجلس الوزراء في الرياض",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRdmlNSUo2ZTVaVVFkN2Uzem1ZV3dPM2xGZlZiOU5ibFdxOWJnRWx1NnhrcW5Eb1NRNTI0M3pWQ0phN2ZmUmc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  },
-  {
-   "title": "اقتصادي / الوزير الجدعان: اللائحة التنفيذية لنظام نزع الملكية الجديد تُوازن المصلحة العامة وحفظ حقوق الملاك بالتعويض العادل",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5iRmpSMmVVYjIzM1B2WVRZMGZSWHBfUFItUjlQNVBIWjA4cEttOVFOalJEUHkyd01uTmVuYTZvel8?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  },
-  {
-   "title": "عام / أمطار على منطقة الباحة",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DVEJvVV9Ed3czdk1OWUNDQ0NTUEhLNUt2LWg4V21uazBHMUdhZU9iTnhjcmlxZllLNDlTQTlTdl9TZ3VzU2c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "23 Dec 2026"
-  },
-  {
-   "title": "علوم وتقنيات / (361) شابًا وفتاةً يشاركون في مشروع \"تمكين الكفاءات في الذكاء الاصطناعي\" بجازان",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53WWl2dlUxLXR2WXBpcmRoejZTM09fVV9mZmN3ZkNmdEpZS0hLbEtSYlpGS2d1eU5yN3NMeDNkOGZ5RVd0YkE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "22 Dec 2026"
-  }
- ],
- "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
- "ok": true,
- "updated": "2026-12-23 19:19"
+ "ok": false,
+ "error": "HTTP Error 503: Service Unavailable",
+ "updated": "2026-12-23 20:23"
 }
