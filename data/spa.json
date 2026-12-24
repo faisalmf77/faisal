@@ -1,5 +1,5 @@
 {
  "ok": false,
- "error": "HTTP Error 503: Service Unavailable",
- "updated": "2026-12-24 14:17"
+ "error": "HTTP Error 429: Too Many Requests",
+ "updated": "2026-12-24 15:18"
 }
