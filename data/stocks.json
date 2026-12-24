@@ -30,8 +30,8 @@
   {
    "sym": "FIG",
    "name": "Figma, Inc.",
-   "price": 14.145,
-   "chg": 0.25,
+   "price": 14.13,
+   "chg": 0.14,
    "cur": "USD",
    "time": "12-24 21:00",
    "label": "Figma, Inc."
@@ -39,10 +39,10 @@
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 87.71,
-   "chg": -3.24,
+   "price": 88.22,
+   "chg": -2.68,
    "cur": "USD",
-   "time": "12-24 21:08",
+   "time": "12-24 21:43",
    "label": "برنت"
   },
   {
@@ -84,13 +84,13 @@
   {
    "sym": "ARKK",
    "name": "ARK Innovation ETF",
-   "price": 77.25,
-   "chg": 0.66,
+   "price": 77.2,
+   "chg": 0.6,
    "cur": "USD",
    "time": "12-24 21:00",
    "label": "ARK Innovation ETF"
   }
  ],
  "ok": true,
- "updated": "2026-12-24 21:18"
+ "updated": "2026-12-24 22:19"
 }
