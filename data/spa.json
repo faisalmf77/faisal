@@ -1,5 +1,55 @@
 {
- "ok": false,
- "error": "HTTP Error 503: Service Unavailable",
- "updated": "2026-12-24 20:21"
+ "items": [
+  {
+   "title": "سياحة وترفيه / رفحاء.. مشاهد جمالية تجمع رحابة السماء وحيوية المكان",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4N2NrcWpPakgyMEo5X0FaYUgtZl9aMmoyV2ZkVlBTc1Fjdm4xTDRsVEViUm1pODV1TjctaUE0S1IxbWZOOEI3c3B3?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "24 Dec 2026"
+  },
+  {
+   "title": "اجتماعي / مجلس الجمعيات الأهلية بالقصيم يكرّم المتميزين في العمل التطوعي",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE02MnZENWJFLXNXZHRtMndNUlFYV0NQRktqUHZZaWtVdDFqOVpWQ3BnRzFUcERKVTdzSC1vaDVrWnc5U0VjMDM0a3BB?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "23 Dec 2026"
+  },
+  {
+   "title": "رياضي / نائب أمير المنطقة الشرقية يرعى حفل ختام \"الموسم الرياضي للمنشآت العائلية\"",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1HMHFkNGRncHJFMG1tZ1ZkLThmMTM2S3lXV2p0RzIwcHFWT3VQcFdUa3FmUXNGalJ0S0xDbEFLN3JOOTVBZFE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "23 Dec 2026"
+  },
+  {
+   "title": "سياحة وترفيه / \"أبو فروة\" والذرة المشوية.. مذاقات موسمية ترافق ليالي الشتاء في مكة المكرمة",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwRHRyQWxPQnR3TlRra2k2MmgtQ0pkb0ZyUlljel9CUkw5ZVBheW1LM0RIMk1ybl9xcG5zLTlhYzY1SjREcVRpMVNB?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "23 Dec 2026"
+  },
+  {
+   "title": "'Abu Farwah' and Grilled Corn Bring Seasonal Flavors to Winter Nights in Makkah",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE83RzlHMFlRenlYYXdHNGxvVzZOTUwtLXZhU205V0M2ZXZKb2wtalNSMDFLQVJmU0pHR2tvQ0pTbkhmRllBSVE?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "24 Dec 2026"
+  },
+  {
+   "title": "بيئي / ذري الأرز الحساوي.. ممارسة زراعية متوارثة في حقول الأحساء",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BMnZEcmcyVUM1UF9uSE1xM2QtdDZSWTJtOFI4MHo0dE9YRFhwNjJOMjR2Y2t1VEhaMEhTenR1akR1YWdCYWc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "24 Dec 2026"
+  },
+  {
+   "title": "ثقافي / معرض \"وِرث 2026\" يفتتح أبوابه في الرياض",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yTnFlNlkzV2Q0Zm1FaTdqV19Zdy13enpiZl9oV3AtbXBWeXNNN09RN2FsdjNhT2d6SUxxMlBOaXhNem40emc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "23 Dec 2026"
+  },
+  {
+   "title": "بيئي / جهود تنمية الغطاء النباتي تدعم إنتاج العسل الجبلي والبري بمنطقة المدينة المنورة",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnS0lta3BwZFJTNnIxb1BrdGlNdHA0X3Zub3R0aGppU0Rlem9jRHRNZjdHZmdRWERmcVIyMGZreDd5b3pOaGc?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "date": "24 Dec 2026"
+  }
+ ],
+ "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
+ "ok": true,
+ "updated": "2026-12-24 21:18"
 }

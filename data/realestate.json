@@ -1,5 +1,44 @@
 {
- "ok": false,
- "error": "HTTP Error 503: Service Unavailable",
- "updated": "2026-12-24 20:21"
+ "srem": "srem.moj.gov.sa غير متاح من الخادم",
+ "link": "https://srem.moj.gov.sa/",
+ "items": [
+  {
+   "title": "تراجع متوسط سعر بيع العقارات 44% الأسبوع الماضي",
+   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQMHlLU0ZUcS1yamNnVUJ2UkRnbFgzN3Bzc20wT191dGR0NEQtUjk1VUNVRlhxWDJHRVFYV3Z0b0I4U3Q4aXpGN3hGSkhvRkpmdnZySWhTVDJFMHJhekFPNDlVRTAweXc0bmhEcmFuS3p1Vjgxdi04aUVuNVVqazZ4ZFRBRFhtSXJHSG1lOU12UU1laWctWHRUWnh1TTdyUHBxMjhieWs3VmFqZXRHcHRBaWlFTVUxbmNYMTZQSlNIRW5MRHV5ZE1ialN1OGJkRXgxdnlCMFJPa1FPenVScW9GOTJUc045M0Q2Y2dEMzZ4THhRdlVyUjZ4X3FjNkdXbXlHSWRGak5mbFZmdU1RSWJRcThyb3lpZXJSNkFiYXBoSGVPQkc2ZTliU3ZENXpKVlRyYUdtcTlPd0x0bzhySXVWNmFoOGVxYS1CUy1tVkxENElpMlFwa1M1RG9NR3lWM04taEJtcFlhQlhlTkVFRk1PZEx6YWtGRU9pYjJlcmJVNnFqQWE0QlNUakxJdldGNWZ6V1YwRHZLWEpreTdXZk10NGV1SzFTV1EzM3hMWHBR?oc=5",
+   "source": "أخبار 24",
+   "date": "20 Dec 2026"
+  },
+  {
+   "title": "\"العدل\" تختبر قوة القطاع العقاري بتدشين 36 مؤشرا الشهر المقبل",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPYWdKLVFDeEZBRzJfVFNTZUZ1enZOY29abTluZ3dxUk81enFfRlA3UUVMR0hUNzlYZFJKWFdsZWJqLVFrQkI4SDdtOHctWGMzQy0yRmdSMElGXzRHUk1uX1pfbkxpTEVkaG9KcXE2Mk1nR1ZfNUl5UWRxVWRpQWdFMlQtVzllYzRacWszeEx4OUF1bHZMLUhZSm9pTHR2cnJ2T3dtN1Rzdm5xaGYzY3ZrRktCSlZwM3pIR0RGcnBtVjdmYjI5bXpvYk9Zb29CckVzWmpDTDFtUmVQMGlFYXdWX2ZQaE1VbENIYWh4Y3l3T0Q1OHgwbnl3b1RVVXlJRlR5TjQzTmRvQXQtVF9L?oc=5",
+   "source": "صحيفة مال",
+   "date": "15 Dec 2026"
+  },
+  {
+   "title": "\"العقارية\" تشتري أراضي من \"روشن\" بـ395 مليون ريال لبناء 972 شقة",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPRzVoUmx5ZUdvNUtUQWY1OXRDUHFfeGZZNzhROG85d1B1Y1o0LUVFdjVVdzRkeDhldFM2ZTBZRlZ6bGRlWmM1Zkg4VE5DNEtZWkpBUzJDSE1sd3I5TFA0Z2VERHp1bXNPTEpfRVVROUxVXy1TVnVtU2dGbnFDekVYOTVwT2xpb0RVWlJxMzFteFJ0Q0Jyazg2dVd2ck16MUJxMFlYZ09kUGtoRWFXRFp6cEFsUmJJdTNXazVsenV3UzFETjIxN0s1RmNoTVlXang3TzZzcTc3Nlg4MXJ5SlYtZkpQTTlHUmJOQ0hWb3ktdHdPRE8xQ1pidWVTbWI0cGpUOU04N0pXemU5RFJCZHZwYjd6ZGRTRDI1NzZaRjVFamxTOUhLdkIydGxHOFhyd2o0V3Z1dm9BeDVicmg1VFNhSWRlNmJRN0ZyWnlaWlpOQy1JU01KOUg1Z05TNllsaDJMVjVQVDRuWGJUZTd5NlBqVXZubVQ5ejA?oc=5",
+   "source": "الشرق بلومبرغ",
+   "date": "24 Dec 2026"
+  },
+  {
+   "title": "السعودية.. تراجع متوسط سعر بيع العقارات 44% وانخفاض الصفقات إلى 2.3 ألف صفقة",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQOHVTck5NM2pHYkJyNGxjQTc5NllpcHQwUGlIeldudjAyQ083Q1dpeUxaa0NHSncxRTdyOTJPVW1ZbVJwN3pJdk1HZ0luNEluMThnUFdveWlQRnlpRVYwMFoxTmcyY21sekVOamJEOHhFWjFSY0VEam1kTnBwMnFnV1FyZzctX2gzcFM5RTZVMm1oTXdHR2hQUmY0R1hIcGZ6UU1YY2hRenhnZVR2WmJpSWgyVHpwQ3dlUnJiRGtYWk5TVTRXMlZJdjlkVU50UFJ3TzlmbVJ1OW84YTlzNjR0VVBZMHBXY204TlBIWG10Rkw0OGNIbUJfcVRXekhvRjdWUGpxdjhEVHVfVE1yWmNoLXNhN1JaUWdpOWV2bG9KQzk2YjRvOFF2Yko3bVNTSnEyNTBTcEQxM09hRmROSlZLNURtQTBkUQ?oc=5",
+   "source": "صحيفة الاقتصاد الإلكترونية",
+   "date": "20 Dec 2026"
+  },
+  {
+   "title": "السوق العقارية السعودية تسجل إشغال مكاتب الرياض عند 97 % خلال الربع الثالث",
+   "link": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxPR2pkdlZScFNESjlpSkpLQUc3TVc5d3AtR3poMHpUT2MyZldnNTJzc2p3WUJLNWREc1MtVExsT1FHNmpxeWtmOHJtdlJHWkpFQ3NZSzhjUVdtZXRGR2pDNlZvTjJ0SzRSZVpXUGRyaExYbWxxYzNVYVF2dWVkNGlkVkZFRlFXUzgzWXJLWUtobXp1SFhqNTVtNlFScGt2WlQ0VUlkT0xwRmtTM29aMEdSQlRBcDhDQVpuSVUwQy16dkNabGdCNy1mN3pqVFRPNE40V0JIQVBRT2hVYThqSUVkZUJ1alByNWNZQjRudjZRZUJZV1FLTkpDXy0yc0I0THNMemJDZ2ZhMVdkLUI4WTRZMHNIdlhnUkE2aVJiMmNKNHRGQ244UlU1Mk1pdjFRZU1lVVkyWVlKUzR2SUlFNF9WY05FbUg0VTB4cGhCVk51NmViQTVtSUpyZHk1OU9QdHcwbzZ6WXBURnpfWF9TU3BpUXJtc01tY1FtQlYzQ0RWVmo4RmRiMXVTelJMRHB1TEZlc3U1ZlNfeTdOYkVqUkdFTDlQY3RDdWRKWlRjaUh0ZnBEbXN4cnVoSnREd3pyclV4bk9YVjZLaUh2M3ozdjhJc1I4a0l3NmRmU3kwTlhrT3Bibnd4a0VNVkpoQXRXYjFDR2JicXp4SU9tUFRyX2ZwMGpzRmpLYmNqQXpmaHI0MWprT2VGSFpMb0xCR2xqLV9peXlKNk1zTFhYdEh2VW5nczh5MmZnN1Z5cmd4VGVqbnVQakRsSnd3ZVVYWXdHdUpOM2NKTzdwSTFSYS1XcDhIWW1kSk9Db3VTaXZF?oc=5",
+   "source": "الشرق الأوسط",
+   "date": "23 Dec 2026"
+  },
+  {
+   "title": "بنان العقارية توقع عقداً لبيع مبنى بلازا 46 في الرياض بقيمة 68 مليون ريال",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wS2ZZb2wtMWlhNmFFbzNLYllaR1hRUjJXbnNDaHVBRGlfRDh4djBYQzFSYnBMOExDeWtCVUlHVm9KdnMtYjBjT1BQMFZiblptTUtkTlMwZ21GdG1LckdlM2xmVFROMFVfZnc?oc=5",
+   "source": "Argaam",
+   "date": "23 Dec 2026"
+  }
+ ],
+ "ok": true,
+ "updated": "2026-12-24 21:18"
 }
