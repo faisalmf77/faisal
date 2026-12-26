@@ -76,9 +76,9 @@
    "home": "Everton",
    "away": "Sunderland",
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "state": "in",
-   "detail": "16'"
+   "detail": "56'"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -86,9 +86,9 @@
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "hs": "0",
-   "as": "1",
+   "as": "2",
    "state": "in",
-   "detail": "16'"
+   "detail": "57'"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -98,7 +98,7 @@
    "hs": "0",
    "as": "0",
    "state": "in",
-   "detail": "16'"
+   "detail": "57'"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -108,7 +108,7 @@
    "hs": "1",
    "as": "0",
    "state": "in",
-   "detail": "16'"
+   "detail": "58'"
   },
   {
    "date": "2026-12-26T17:30Z",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-26 18:15"
+ "updated": "2026-12-26 19:15"
 }
