@@ -115,10 +115,10 @@
    "name": "LIV @ HUL",
    "home": "Hull City",
    "away": "Liverpool",
-   "hs": "0",
+   "hs": "1",
    "as": "1",
    "state": "in",
-   "detail": "HT"
+   "detail": "90'+4'"
   },
   {
    "date": "2026-12-26T20:00Z",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-26 21:23"
+ "updated": "2026-12-26 22:22"
 }
