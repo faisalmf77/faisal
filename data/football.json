@@ -76,9 +76,9 @@
    "home": "Everton",
    "away": "Sunderland",
    "hs": "0",
-   "as": "1",
-   "state": "in",
-   "detail": "56'"
+   "as": "2",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -86,9 +86,9 @@
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "hs": "0",
-   "as": "2",
-   "state": "in",
-   "detail": "57'"
+   "as": "4",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -97,8 +97,8 @@
    "away": "Brentford",
    "hs": "0",
    "as": "0",
-   "state": "in",
-   "detail": "57'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -107,8 +107,8 @@
    "away": "AFC Bournemouth",
    "hs": "1",
    "as": "0",
-   "state": "in",
-   "detail": "58'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-26T17:30Z",
@@ -139,15 +139,15 @@
    "rank": "1"
   },
   {
-   "team": "Manchester City",
-   "gamesPlayed": "16",
-   "points": "31",
+   "team": "Brighton & Hove Albion",
+   "gamesPlayed": "17",
+   "points": "33",
    "rank": "2"
   },
   {
-   "team": "Brighton & Hove Albion",
+   "team": "Manchester City",
    "gamesPlayed": "16",
-   "points": "30",
+   "points": "31",
    "rank": "3"
   },
   {
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-26 19:15"
+ "updated": "2026-12-26 20:15"
 }
