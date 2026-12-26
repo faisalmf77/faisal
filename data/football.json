@@ -67,8 +67,8 @@
    "away": "Leeds United",
    "hs": "2",
    "as": "0",
-   "state": "in",
-   "detail": "89'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -77,8 +77,8 @@
    "away": "Sunderland",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "16'"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -86,9 +86,9 @@
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "as": "1",
+   "state": "in",
+   "detail": "16'"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -97,18 +97,18 @@
    "away": "Brentford",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "16'"
   },
   {
    "date": "2026-12-26T15:00Z",
    "name": "BOU @ TOT",
    "home": "Tottenham Hotspur",
    "away": "AFC Bournemouth",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "16'"
   },
   {
    "date": "2026-12-26T17:30Z",
@@ -157,18 +157,18 @@
    "rank": "4"
   },
   {
-   "team": "Leeds United",
-   "gamesPlayed": "16",
-   "points": "27",
+   "team": "Aston Villa",
+   "gamesPlayed": "17",
+   "points": "28",
    "rank": "5"
   },
   {
-   "team": "Brentford",
-   "gamesPlayed": "16",
-   "points": "25",
+   "team": "Leeds United",
+   "gamesPlayed": "17",
+   "points": "27",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-26 17:16"
+ "updated": "2026-12-26 18:15"
 }
