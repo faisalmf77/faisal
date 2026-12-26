@@ -65,10 +65,10 @@
    "name": "LEE @ AVL",
    "home": "Aston Villa",
    "away": "Leeds United",
-   "hs": "0",
+   "hs": "2",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "HT"
   },
   {
    "date": "2026-12-26T15:00Z",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-26 15:22"
+ "updated": "2026-12-26 16:17"
 }
