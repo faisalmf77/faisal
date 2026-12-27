@@ -209,9 +209,9 @@
    "chance": 100,
    "news": "",
    "price": 11.7,
-   "form": "6.5",
+   "form": "7.0",
    "sel": "21.1",
-   "pts": 86,
+   "pts": 89,
    "fx": [
     {
      "gw": 18,
@@ -236,9 +236,9 @@
    "chance": null,
    "news": "",
    "price": 7.5,
-   "form": "2.5",
+   "form": "2.7",
    "sel": "10.9",
-   "pts": 62,
+   "pts": 63,
    "fx": [
     {
      "gw": 18,
@@ -342,10 +342,10 @@
    "club": "CHE",
    "status": "d",
    "chance": 75,
-   "news": "Unspecified injury - 75% chance of playing",
+   "news": "Knee injury - 75% chance of playing",
    "price": 7.6,
    "form": "3.0",
-   "sel": "31.3",
+   "sel": "31.8",
    "pts": 65,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-27 19:17"
+ "updated": "2026-12-27 20:22"
 }
