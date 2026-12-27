@@ -51,7 +51,7 @@
    "price": 26.08,
    "chg": -0.76,
    "cur": "SAR",
-   "time": "12-27 13:09",
+   "time": "12-27 14:01",
    "label": "أرامكو"
   },
   {
@@ -66,19 +66,19 @@
   {
    "sym": "^TASI.SR",
    "name": "Tadawul All Shares Index",
-   "price": 9780.31,
-   "chg": -0.5,
+   "price": 9773.4,
+   "chg": -0.57,
    "cur": "SAR",
-   "time": "12-27 13:09",
+   "time": "12-27 14:01",
    "label": "تاسي"
   },
   {
    "sym": "1120.SR",
    "name": "Al Rajhi Bank",
-   "price": 59.0,
-   "chg": 0.08,
+   "price": 58.95,
+   "chg": -0.0,
    "cur": "SAR",
-   "time": "12-27 13:09",
+   "time": "12-27 14:01",
    "label": "الراجحي"
   },
   {
@@ -92,5 +92,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-27 13:24"
+ "updated": "2026-12-27 14:16"
 }
