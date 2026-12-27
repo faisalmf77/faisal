@@ -66,9 +66,9 @@
    "home": "Coventry City",
    "away": "Chelsea",
    "hs": "0",
-   "as": "1",
+   "as": "3",
    "state": "in",
-   "detail": "17'"
+   "detail": "62'"
   },
   {
    "date": "2026-12-27T16:30Z",
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-27 17:16"
+ "updated": "2026-12-27 18:19"
 }
