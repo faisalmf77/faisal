@@ -209,9 +209,9 @@
    "chance": 100,
    "news": "",
    "price": 11.7,
-   "form": "7.0",
+   "form": "7.5",
    "sel": "21.1",
-   "pts": 89,
+   "pts": 92,
    "fx": [
     {
      "gw": 18,
@@ -236,9 +236,9 @@
    "chance": null,
    "news": "",
    "price": 7.5,
-   "form": "2.7",
+   "form": "3.0",
    "sel": "10.9",
-   "pts": 63,
+   "pts": 65,
    "fx": [
     {
      "gw": 18,
@@ -345,7 +345,7 @@
    "news": "Knee injury - 75% chance of playing",
    "price": 7.6,
    "form": "3.0",
-   "sel": "31.8",
+   "sel": "32.0",
    "pts": 65,
    "fx": [
     {
@@ -399,7 +399,7 @@
    "news": "",
    "price": 3.8,
    "form": "2.3",
-   "sel": "8.0",
+   "sel": "8.1",
    "pts": 35,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-27 20:22"
+ "updated": "2026-12-27 21:17"
 }
