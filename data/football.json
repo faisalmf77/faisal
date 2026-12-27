@@ -61,74 +61,34 @@
  ],
  "pl": [
   {
-   "date": "2026-12-26T12:30Z",
-   "name": "LEE @ AVL",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "hs": "2",
-   "as": "0",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-26T15:00Z",
-   "name": "SUN @ EVE",
-   "home": "Everton",
-   "away": "Sunderland",
-   "hs": "0",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-26T15:00Z",
-   "name": "BHA @ FUL",
-   "home": "Fulham",
-   "away": "Brighton & Hove Albion",
-   "hs": "0",
-   "as": "4",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-26T15:00Z",
-   "name": "BRE @ IPS",
-   "home": "Ipswich Town",
-   "away": "Brentford",
+   "date": "2026-12-27T14:00Z",
+   "name": "CHE @ COV",
+   "home": "Coventry City",
+   "away": "Chelsea",
    "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
   },
   {
-   "date": "2026-12-26T15:00Z",
-   "name": "BOU @ TOT",
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "hs": "1",
+   "date": "2026-12-27T16:30Z",
+   "name": "NFO @ MAN",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
   },
   {
-   "date": "2026-12-26T17:30Z",
-   "name": "LIV @ HUL",
-   "home": "Hull City",
-   "away": "Liverpool",
-   "hs": "1",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-26T20:00Z",
-   "name": "MNC @ NEW",
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "hs": "1",
-   "as": "2",
-   "state": "post",
-   "detail": "FT"
+   "date": "2026-12-27T19:00Z",
+   "name": "ARS @ CRY",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -170,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-27 10:20"
+ "updated": "2026-12-27 11:15"
 }
