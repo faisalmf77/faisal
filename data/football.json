@@ -61,34 +61,34 @@
  ],
  "pl": [
   {
-   "date": "2026-12-27T14:00Z",
-   "name": "CHE @ COV",
-   "home": "Coventry City",
-   "away": "Chelsea",
-   "hs": "1",
-   "as": "3",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-27T16:30Z",
-   "name": "NFO @ MAN",
-   "home": "Manchester United",
-   "away": "Nottingham Forest",
-   "hs": "2",
+   "date": "2026-12-29T19:30Z",
+   "name": "LEE @ HUL",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
   },
   {
-   "date": "2026-12-27T19:00Z",
-   "name": "ARS @ CRY",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "hs": "1",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
+   "date": "2026-12-29T19:30Z",
+   "name": "BHA @ TOT",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-29T20:15Z",
+   "name": "MNC @ EVE",
+   "home": "Everton",
+   "away": "Manchester City",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-28 07:15"
+ "updated": "2026-12-28 08:21"
 }
