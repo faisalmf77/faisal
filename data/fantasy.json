@@ -291,7 +291,7 @@
    "news": "",
    "price": 6.4,
    "form": "4.8",
-   "sel": "49.9",
+   "sel": "49.8",
    "pts": 103,
    "fx": [
     {
@@ -345,7 +345,7 @@
    "news": "Knee injury - 75% chance of playing",
    "price": 7.7,
    "form": "3.6",
-   "sel": "33.2",
+   "sel": "33.3",
    "pts": 65,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-28 09:24"
+ "updated": "2026-12-28 10:17"
 }
