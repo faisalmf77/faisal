@@ -85,17 +85,17 @@
    "name": "ARS @ CRY",
    "home": "Crystal Palace",
    "away": "Arsenal",
-   "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "64'"
+   "hs": "1",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
   {
    "team": "Arsenal",
-   "gamesPlayed": "16",
-   "points": "37",
+   "gamesPlayed": "17",
+   "points": "38",
    "rank": "1"
   },
   {
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-27 23:20"
+ "updated": "2026-12-28 07:15"
 }
