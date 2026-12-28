@@ -1,55 +1,5 @@
 {
- "items": [
-  {
-   "title": "عام / خادم الحرمين الشريفين يُصدر أمرًا ملكيًا بتسمية خمسة أعضاء في المحكمة الإدارية العليا بديوان المظالم",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1NRVMyRGJjX0FPRXcyVnVVXzZidHFxRnFQM3JRSmRabXg3OWplS2hybTZSQ2RKRV9TVTAxN1VYX2t1WWxaN2c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Dec 2026"
-  },
-  {
-   "title": "سياحة وترفيه / معالم حائل وموروثها الشعبي يجذبان زوار معرض \"واحة الأمن\" بالصياهد",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NQ01qbzZleW95M2t3LUVaTjRzdFBaX19qTmZESHI5UGY0OWJheGVBc2IzN0JNZVNsSHV3UmlGdHE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Dec 2026"
-  },
-  {
-   "title": "عام / التحالف: تعرض أحد المحولات الكهربائية بمحطة نقل كهرباء في جدة لاعتداء من قبل الميليشيا الحوثية الإرهابية",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOVHJlM0Q2X0tjLV9icXRiTmhpQUx3eDdaMi1UTjVTRHFqMk5nOWVVRVI4bXY4UVk0amlKbmdwZ015aGtDV3c?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "27 Dec 2026"
-  },
-  {
-   "title": "ثقافي / تقارب الآبار في لينة التاريخية.. ملامح من الاستيطان البشري حول موارد المياه",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kemNMTUV5X1dSVnlyRS1OSU1Yb2d2NWlCR3JwUGZBcGxkTmpLNzlfUWQyb2QwNHpXcXlUSWJkN28zMnBRNVJHZ2dB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Dec 2026"
-  },
-  {
-   "title": "عام / حرس الحدود في معرض \"واحة الأمن\".. تاريخٌ خالدٌ في حماية وتأمين حدود الوطن",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CU21SRHNhdHBJNUp3S01vUU5veDhHcXZ4blhpbGRlWHlpdkppempFclZ2d0dHZFZCbEd2Ql9SNktienBhWHZQRHRB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Dec 2026"
-  },
-  {
-   "title": "سياحة وترفيه/ الحديقة البركانية بالمدينة المنورة.. إرث طبيعي يعزز جودة الحياة",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kX3pNb2xqdDduTFhXc2lrNXRRTzd6Z2R1N1dzSVRMLUcwSkxsSGhlVm5FeVpwTE8tT3NBUHc5M25lNkxLV1FaeVJB?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "27 Dec 2026"
-  },
-  {
-   "title": "ثقافي / لقاءات أدبية وفنية تختتم برنامج \"ليالي المكتبات\" بجازان",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHeXo5c0h6bXJiaFJOWmRLanhURkxOZEQwbjJKNGlkdHZjZVFMUld6YURZcGtEQUFVNmI4LUNWYk9sOHM2ZUE?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "27 Dec 2026"
-  },
-  {
-   "title": "ثقافي / دارة الملك عبدالعزيز تُعرّف بتاريخ الإبل وتراثها عبر جناحها في مهرجان الملك عبدالعزيز للإبل الـ(11)",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZcDVfVHAyeE5yTi1raEJXY1lnV2ZBcElsVG5hbG04eEFkQW9xQWxRZXNyZFg0NVJnUGNLa2I2U1J3NWhuRWc?oc=5",
-   "source": "وكالة الأنباء السعودية",
-   "date": "28 Dec 2026"
-  }
- ],
- "note": "عبر فهرس أخبار Google لموقع واس (spa.gov.sa لا يوفر RSS)",
- "ok": true,
- "updated": "2026-12-28 15:15"
+ "ok": false,
+ "error": "HTTP Error 503: Service Unavailable",
+ "updated": "2026-12-28 16:25"
 }
