@@ -3,19 +3,19 @@
   {
    "sym": "^TASI.SR",
    "name": "Tadawul All Shares Index",
-   "price": 9727.79,
-   "chg": -0.38,
+   "price": 9725.67,
+   "chg": -0.4,
    "cur": "SAR",
-   "time": "12-28 14:07",
+   "time": "12-28 15:00",
    "label": "تاسي"
   },
   {
    "sym": "GC=F",
    "name": "Gold Feb 27",
-   "price": 3612.3,
-   "chg": -0.94,
+   "price": 3612.9,
+   "chg": -0.93,
    "cur": "USD",
-   "time": "12-28 14:11",
+   "time": "12-28 15:05",
    "label": "الذهب (أونصة)"
   },
   {
@@ -24,7 +24,7 @@
    "price": 88.48,
    "chg": -2.56,
    "cur": "USD",
-   "time": "12-28 14:11",
+   "time": "12-28 15:05",
    "label": "برنت"
   },
   {
@@ -33,10 +33,10 @@
    "price": 3.7511,
    "chg": null,
    "cur": "SAR",
-   "time": "12-28 14:22",
+   "time": "12-28 15:15",
    "label": "الدولار/ريال"
   }
  ],
  "ok": true,
- "updated": "2026-12-28 14:22"
+ "updated": "2026-12-28 15:15"
 }
