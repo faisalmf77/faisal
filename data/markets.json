@@ -3,40 +3,40 @@
   {
    "sym": "^TASI.SR",
    "name": "Tadawul All Shares Index",
-   "price": 9723.3,
-   "chg": -0.27,
+   "price": 9726.53,
+   "chg": -0.23,
    "cur": "SAR",
-   "time": "12-29 14:09",
+   "time": "12-29 15:00",
    "label": "تاسي"
   },
   {
    "sym": "GC=F",
    "name": "Gold Feb 27",
-   "price": 3607.2,
-   "chg": 0.11,
+   "price": 3602.1,
+   "chg": -0.03,
    "cur": "USD",
-   "time": "12-29 14:14",
+   "time": "12-29 15:07",
    "label": "الذهب (أونصة)"
   },
   {
    "sym": "BZ=F",
    "name": "Brent Crude Oil Last Day Financ",
-   "price": 88.48,
-   "chg": -1.85,
+   "price": 88.07,
+   "chg": -2.31,
    "cur": "USD",
-   "time": "12-29 14:14",
+   "time": "12-29 15:06",
    "label": "برنت"
   },
   {
    "sym": "SAR=X",
    "name": "USD/SAR",
-   "price": 3.753,
+   "price": 3.752,
    "chg": null,
    "cur": "SAR",
-   "time": "12-29 14:02",
+   "time": "12-29 15:15",
    "label": "الدولار/ريال"
   }
  ],
  "ok": true,
- "updated": "2026-12-29 14:24"
+ "updated": "2026-12-29 15:17"
 }
