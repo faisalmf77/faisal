@@ -102,7 +102,7 @@
    "news": "",
    "price": 5.5,
    "form": "1.2",
-   "sel": "35.0",
+   "sel": "34.9",
    "pts": 65,
    "fx": [
     {
@@ -129,7 +129,7 @@
    "news": "",
    "price": 5.5,
    "form": "4.3",
-   "sel": "17.8",
+   "sel": "17.9",
    "pts": 71,
    "fx": [
     {
@@ -210,7 +210,7 @@
    "news": "",
    "price": 11.7,
    "form": "8.2",
-   "sel": "22.3",
+   "sel": "22.4",
    "pts": 92,
    "fx": [
     {
@@ -369,7 +369,7 @@
    "club": "TOT",
    "status": "i",
    "chance": 0,
-   "news": "Unspecified injury - Expected back 3 Jan",
+   "news": "Knee injury - Expected back 3 Jan",
    "price": 3.8,
    "form": "0.0",
    "sel": "12.7",
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-29 10:22"
+ "updated": "2026-12-29 11:18"
 }
