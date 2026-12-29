@@ -1,8 +1,8 @@
 {
  "next": {
-  "id": 18,
-  "name": "Gameweek 18",
-  "deadline": "2026-12-29T18:00:00Z"
+  "id": 19,
+  "name": "Gameweek 19",
+  "deadline": "2027-01-01T18:30:00Z"
  },
  "events": [
   {
@@ -74,23 +74,23 @@
    "chance": 100,
    "news": "",
    "price": 6.2,
-   "form": "2.2",
-   "sel": "42.4",
+   "form": "1.8",
+   "sel": "42.6",
    "pts": 74,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "FUL",
-     "home": false,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 2
-    },
     {
      "gw": 19,
      "opp": "IPS",
      "home": true,
      "kickoff": "2027-01-02T15:00:00Z",
      "diff": 2
+    },
+    {
+     "gw": 20,
+     "opp": "BRE",
+     "home": true,
+     "kickoff": "2027-01-05T19:30:00Z",
+     "diff": 3
     }
    ]
   },
@@ -101,23 +101,23 @@
    "chance": 100,
    "news": "",
    "price": 5.5,
-   "form": "1.4",
-   "sel": "33.3",
+   "form": "1.2",
+   "sel": "34.3",
    "pts": 65,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "FUL",
-     "home": false,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 2
-    },
     {
      "gw": 19,
      "opp": "IPS",
      "home": true,
      "kickoff": "2027-01-02T15:00:00Z",
      "diff": 2
+    },
+    {
+     "gw": 20,
+     "opp": "BRE",
+     "home": true,
+     "kickoff": "2027-01-05T19:30:00Z",
+     "diff": 3
     }
    ]
   },
@@ -128,23 +128,23 @@
    "chance": 100,
    "news": "",
    "price": 5.5,
-   "form": "4.4",
+   "form": "3.7",
    "sel": "18.0",
    "pts": 71,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "EVE",
-     "home": false,
-     "kickoff": "2026-12-29T20:15:00Z",
-     "diff": 3
-    },
     {
      "gw": 19,
      "opp": "TOT",
      "home": true,
      "kickoff": "2027-01-03T16:30:00Z",
      "diff": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LEE",
+     "home": false,
+     "kickoff": "2027-01-06T20:15:00Z",
+     "diff": 4
     }
    ]
   },
@@ -155,23 +155,23 @@
    "chance": null,
    "news": "",
    "price": 5.8,
-   "form": "7.4",
-   "sel": "56.5",
+   "form": "6.2",
+   "sel": "56.8",
    "pts": 115,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "TOT",
-     "home": false,
-     "kickoff": "2026-12-29T19:30:00Z",
-     "diff": 3
-    },
     {
      "gw": 19,
      "opp": "MUN",
      "home": true,
      "kickoff": "2027-01-02T12:30:00Z",
      "diff": 2
+    },
+    {
+     "gw": 20,
+     "opp": "BOU",
+     "home": true,
+     "kickoff": "2027-01-05T19:30:00Z",
+     "diff": 3
     }
    ]
   },
@@ -187,18 +187,18 @@
    "pts": 10,
    "fx": [
     {
-     "gw": 18,
-     "opp": "NEW",
-     "home": false,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 3
-    },
-    {
      "gw": 19,
      "opp": "FUL",
      "home": true,
      "kickoff": "2027-01-02T15:00:00Z",
      "diff": 2
+    },
+    {
+     "gw": 20,
+     "opp": "HUL",
+     "home": true,
+     "kickoff": "2027-01-05T19:30:00Z",
+     "diff": 3
     }
    ]
   },
@@ -209,23 +209,23 @@
    "chance": 100,
    "news": "",
    "price": 11.7,
-   "form": "8.2",
-   "sel": "23.9",
+   "form": "6.8",
+   "sel": "22.0",
    "pts": 92,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "SUN",
-     "home": true,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 2
-    },
     {
      "gw": 19,
      "opp": "BHA",
      "home": false,
      "kickoff": "2027-01-02T12:30:00Z",
      "diff": 4
+    },
+    {
+     "gw": 20,
+     "opp": "NEW",
+     "home": true,
+     "kickoff": "2027-01-07T20:00:00Z",
+     "diff": 3
     }
    ]
   },
@@ -236,23 +236,23 @@
    "chance": null,
    "news": "",
    "price": 7.5,
-   "form": "3.4",
+   "form": "2.8",
    "sel": "10.6",
    "pts": 65,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "SUN",
-     "home": true,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 2
-    },
     {
      "gw": 19,
      "opp": "BHA",
      "home": false,
      "kickoff": "2027-01-02T12:30:00Z",
      "diff": 4
+    },
+    {
+     "gw": 20,
+     "opp": "NEW",
+     "home": true,
+     "kickoff": "2027-01-07T20:00:00Z",
+     "diff": 3
     }
    ]
   },
@@ -263,23 +263,23 @@
    "chance": null,
    "news": "",
    "price": 8.1,
-   "form": "4.4",
-   "sel": "44.5",
+   "form": "3.7",
+   "sel": "43.9",
    "pts": 81,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "IPS",
-     "home": false,
-     "kickoff": "2026-12-30T20:15:00Z",
-     "diff": 2
-    },
     {
      "gw": 19,
      "opp": "NEW",
      "home": true,
      "kickoff": "2027-01-03T14:00:00Z",
      "diff": 3
+    },
+    {
+     "gw": 20,
+     "opp": "CRY",
+     "home": false,
+     "kickoff": "2027-01-06T19:30:00Z",
+     "diff": 2
     }
    ]
   },
@@ -290,23 +290,23 @@
    "chance": null,
    "news": "",
    "price": 6.4,
-   "form": "5.4",
-   "sel": "48.2",
+   "form": "4.5",
+   "sel": "49.8",
    "pts": 103,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "TOT",
-     "home": false,
-     "kickoff": "2026-12-29T19:30:00Z",
-     "diff": 3
-    },
     {
      "gw": 19,
      "opp": "MUN",
      "home": true,
      "kickoff": "2027-01-02T12:30:00Z",
      "diff": 2
+    },
+    {
+     "gw": 20,
+     "opp": "BOU",
+     "home": true,
+     "kickoff": "2027-01-05T19:30:00Z",
+     "diff": 3
     }
    ]
   },
@@ -317,23 +317,23 @@
    "chance": 100,
    "news": "",
    "price": 15.9,
-   "form": "9.0",
-   "sel": "79.3",
+   "form": "7.5",
+   "sel": "79.4",
    "pts": 126,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "EVE",
-     "home": false,
-     "kickoff": "2026-12-29T20:15:00Z",
-     "diff": 3
-    },
     {
      "gw": 19,
      "opp": "TOT",
      "home": true,
      "kickoff": "2027-01-03T16:30:00Z",
      "diff": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LEE",
+     "home": false,
+     "kickoff": "2027-01-06T20:15:00Z",
+     "diff": 4
     }
    ]
   },
@@ -344,23 +344,23 @@
    "chance": 75,
    "news": "Knee injury - 75% chance of playing",
    "price": 7.7,
-   "form": "3.6",
-   "sel": "35.9",
+   "form": "3.0",
+   "sel": "35.4",
    "pts": 65,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "IPS",
-     "home": false,
-     "kickoff": "2026-12-30T20:15:00Z",
-     "diff": 2
-    },
     {
      "gw": 19,
      "opp": "NEW",
      "home": true,
      "kickoff": "2027-01-03T14:00:00Z",
      "diff": 3
+    },
+    {
+     "gw": 20,
+     "opp": "CRY",
+     "home": false,
+     "kickoff": "2027-01-06T19:30:00Z",
+     "diff": 2
     }
    ]
   },
@@ -372,22 +372,22 @@
    "news": "Knee injury - Expected back 3 Jan",
    "price": 3.8,
    "form": "0.0",
-   "sel": "12.5",
+   "sel": "12.4",
    "pts": 0,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "BHA",
-     "home": true,
-     "kickoff": "2026-12-29T19:30:00Z",
-     "diff": 4
-    },
     {
      "gw": 19,
      "opp": "MCI",
      "home": false,
      "kickoff": "2027-01-03T16:30:00Z",
      "diff": 5
+    },
+    {
+     "gw": 20,
+     "opp": "FUL",
+     "home": false,
+     "kickoff": "2027-01-06T19:30:00Z",
+     "diff": 2
     }
    ]
   },
@@ -398,23 +398,23 @@
    "chance": null,
    "news": "",
    "price": 3.8,
-   "form": "2.6",
-   "sel": "8.4",
+   "form": "2.2",
+   "sel": "8.0",
    "pts": 35,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "CHE",
-     "home": true,
-     "kickoff": "2026-12-30T20:15:00Z",
-     "diff": 3
-    },
     {
      "gw": 19,
      "opp": "ARS",
      "home": false,
      "kickoff": "2027-01-02T15:00:00Z",
      "diff": 5
+    },
+    {
+     "gw": 20,
+     "opp": "COV",
+     "home": true,
+     "kickoff": "2027-01-06T19:30:00Z",
+     "diff": 2
     }
    ]
   },
@@ -426,22 +426,22 @@
    "news": "",
    "price": 4.1,
    "form": "0.2",
-   "sel": "4.8",
+   "sel": "4.5",
    "pts": 5,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "BOU",
-     "home": true,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 3
-    },
     {
      "gw": 19,
      "opp": "BRE",
      "home": false,
      "kickoff": "2027-01-02T15:00:00Z",
      "diff": 4
+    },
+    {
+     "gw": 20,
+     "opp": "CHE",
+     "home": true,
+     "kickoff": "2027-01-06T19:30:00Z",
+     "diff": 3
     }
    ]
   },
@@ -453,26 +453,26 @@
    "news": "",
    "price": 4.2,
    "form": "0.0",
-   "sel": "4.1",
+   "sel": "3.6",
    "pts": 0,
    "fx": [
-    {
-     "gw": 18,
-     "opp": "ARS",
-     "home": true,
-     "kickoff": "2026-12-30T19:30:00Z",
-     "diff": 4
-    },
     {
      "gw": 19,
      "opp": "NFO",
      "home": false,
      "kickoff": "2027-01-02T15:00:00Z",
      "diff": 3
+    },
+    {
+     "gw": 20,
+     "opp": "TOT",
+     "home": true,
+     "kickoff": "2027-01-06T19:30:00Z",
+     "diff": 3
     }
    ]
   }
  },
  "ok": true,
- "updated": "2026-12-29 21:23"
+ "updated": "2026-12-29 22:22"
 }
