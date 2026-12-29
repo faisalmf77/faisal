@@ -66,19 +66,19 @@
    "home": "Hull City",
    "away": "Leeds United",
    "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "as": "3",
+   "state": "in",
+   "detail": "45'+1'"
   },
   {
    "date": "2026-12-29T19:30Z",
    "name": "BHA @ TOT",
    "home": "Tottenham Hotspur",
    "away": "Brighton & Hove Albion",
-   "hs": "0",
-   "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "hs": "1",
+   "as": "1",
+   "state": "in",
+   "detail": "45'+2'"
   },
   {
    "date": "2026-12-29T20:15Z",
@@ -87,8 +87,8 @@
    "away": "Manchester City",
    "hs": "0",
    "as": "0",
-   "state": "pre",
-   "detail": "Scheduled"
+   "state": "in",
+   "detail": "1'"
   }
  ],
  "plTop": [
@@ -130,5 +130,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-29 22:22"
+ "updated": "2026-12-29 23:15"
 }
