@@ -1,5 +1,55 @@
 {
- "ok": false,
- "error": "HTTP Error 503: Service Unavailable",
- "updated": "2026-12-29 13:25"
+ "items": [
+  {
+   "title": "طرح 38 مشروعًا عبر منصة «استطلاع» لأخذ مرئيات العموم والقطاعين الحكومي والخاص",
+   "link": "https://www.uqn.gov.sa/news/reports/4002739",
+   "source": "جريدة أم القرى",
+   "date": "28 Dec 2026"
+  },
+  {
+   "title": "وزير الدفاع يصل إلى العاصمة الصينية بكين",
+   "link": "https://www.uqn.gov.sa/news/custodian-of-the-two-holy-mosques/4002736",
+   "source": "جريدة أم القرى",
+   "date": "27 Dec 2026"
+  },
+  {
+   "title": "وزير الدفاع يلتقي رئيس وزراء الجمهورية الهيلينية",
+   "link": "https://www.uqn.gov.sa/news/4002735",
+   "source": "جريدة أم القرى",
+   "date": "27 Dec 2026"
+  },
+  {
+   "title": "تعديلات وثيقة دليل تقديم الخدمة الكهربائية",
+   "link": "https://www.uqn.gov.sa/decisions-and-regulations/4002698",
+   "source": "جريدة أم القرى",
+   "date": "25 Dec 2026"
+  },
+  {
+   "title": "لائحة تأشيرة الزيارة لغرض السياحة",
+   "link": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689",
+   "source": "جريدة أم القرى",
+   "date": "25 Dec 2026"
+  },
+  {
+   "title": "آلية معالجة أوضاع التراخيص السياحية السارية عند تأثر السجل التجاري أو الترخيص البلدي أو تصريح الدفاع المدني المرتبط بها",
+   "link": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002687",
+   "source": "جريدة أم القرى",
+   "date": "25 Dec 2026"
+  },
+  {
+   "title": "القواعد المنظمة للتعاقد على توطين الصناعة ونقل المعرفة",
+   "link": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002681",
+   "source": "جريدة أم القرى",
+   "date": "25 Dec 2026"
+  },
+  {
+   "title": "لائحة الفعاليات الرياضية",
+   "link": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002714",
+   "source": "جريدة أم القرى",
+   "date": "21 Dec 2026"
+  }
+ ],
+ "note": "عبر المصادر الرسمية لجريدة أم القرى (uqn.gov.sa)",
+ "ok": true,
+ "updated": "2026-12-29 14:03"
 }
