@@ -102,7 +102,7 @@
    "news": "",
    "price": 5.5,
    "form": "1.2",
-   "sel": "35.4",
+   "sel": "35.1",
    "pts": 65,
    "fx": [
     {
@@ -210,7 +210,7 @@
    "news": "",
    "price": 11.7,
    "form": "8.2",
-   "sel": "21.9",
+   "sel": "22.2",
    "pts": 92,
    "fx": [
     {
@@ -237,7 +237,7 @@
    "news": "",
    "price": 7.5,
    "form": "3.4",
-   "sel": "10.8",
+   "sel": "10.7",
    "pts": 65,
    "fx": [
     {
@@ -264,7 +264,7 @@
    "news": "",
    "price": 8.1,
    "form": "4.4",
-   "sel": "43.3",
+   "sel": "43.5",
    "pts": 81,
    "fx": [
     {
@@ -291,7 +291,7 @@
    "news": "",
    "price": 6.4,
    "form": "4.8",
-   "sel": "49.5",
+   "sel": "49.3",
    "pts": 103,
    "fx": [
     {
@@ -345,7 +345,7 @@
    "news": "Knee injury - 75% chance of playing",
    "price": 7.7,
    "form": "3.6",
-   "sel": "34.3",
+   "sel": "34.6",
    "pts": 65,
    "fx": [
     {
@@ -372,7 +372,7 @@
    "news": "Unspecified injury - Expected back 3 Jan",
    "price": 3.8,
    "form": "0.0",
-   "sel": "12.8",
+   "sel": "12.7",
    "pts": 0,
    "fx": [
     {
@@ -424,7 +424,7 @@
    "status": "a",
    "chance": null,
    "news": "",
-   "price": 4.2,
+   "price": 4.1,
    "form": "0.2",
    "sel": "4.5",
    "pts": 5,
@@ -453,7 +453,7 @@
    "news": "",
    "price": 4.2,
    "form": "0.0",
-   "sel": "3.7",
+   "sel": "3.8",
    "pts": 0,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-28 23:21"
+ "updated": "2026-12-29 07:24"
 }
