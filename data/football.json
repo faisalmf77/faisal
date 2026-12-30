@@ -66,9 +66,9 @@
    "home": "Hull City",
    "away": "Leeds United",
    "hs": "0",
-   "as": "3",
-   "state": "in",
-   "detail": "45'+1'"
+   "as": "5",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-29T19:30Z",
@@ -77,8 +77,8 @@
    "away": "Brighton & Hove Albion",
    "hs": "1",
    "as": "1",
-   "state": "in",
-   "detail": "45'+2'"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-29T20:15Z",
@@ -87,8 +87,8 @@
    "away": "Manchester City",
    "hs": "0",
    "as": "0",
-   "state": "in",
-   "detail": "1'"
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
@@ -100,35 +100,35 @@
   },
   {
    "team": "Manchester City",
-   "gamesPlayed": "17",
-   "points": "34",
+   "gamesPlayed": "18",
+   "points": "35",
    "rank": "2"
   },
   {
    "team": "Brighton & Hove Albion",
-   "gamesPlayed": "17",
-   "points": "33",
+   "gamesPlayed": "18",
+   "points": "34",
    "rank": "3"
+  },
+  {
+   "team": "Leeds United",
+   "gamesPlayed": "18",
+   "points": "30",
+   "rank": "4"
   },
   {
    "team": "Liverpool",
    "gamesPlayed": "17",
    "points": "30",
-   "rank": "4"
+   "rank": "5"
   },
   {
    "team": "Aston Villa",
    "gamesPlayed": "17",
    "points": "28",
-   "rank": "5"
-  },
-  {
-   "team": "Leeds United",
-   "gamesPlayed": "17",
-   "points": "27",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-29 23:15"
+ "updated": "2026-12-30 07:17"
 }
