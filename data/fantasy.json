@@ -74,9 +74,9 @@
    "chance": 100,
    "news": "",
    "price": 6.2,
-   "form": "1.8",
+   "form": "2.0",
    "sel": "42.7",
-   "pts": 74,
+   "pts": 75,
    "fx": [
     {
      "gw": 19,
@@ -102,7 +102,7 @@
    "news": "",
    "price": 5.5,
    "form": "1.2",
-   "sel": "34.1",
+   "sel": "34.0",
    "pts": 65,
    "fx": [
     {
@@ -209,9 +209,9 @@
    "chance": 100,
    "news": "",
    "price": 11.8,
-   "form": "6.8",
+   "form": "6.7",
    "sel": "22.0",
-   "pts": 92,
+   "pts": 91,
    "fx": [
     {
      "gw": 19,
@@ -236,9 +236,9 @@
    "chance": null,
    "news": "",
    "price": 7.5,
-   "form": "2.8",
+   "form": "3.3",
    "sel": "10.6",
-   "pts": 65,
+   "pts": 68,
    "fx": [
     {
      "gw": 19,
@@ -340,12 +340,12 @@
   "165": {
    "web": "João Pedro",
    "club": "CHE",
-   "status": "d",
-   "chance": 75,
-   "news": "Knee injury - 75% chance of playing",
+   "status": "a",
+   "chance": 100,
+   "news": "",
    "price": 7.7,
    "form": "3.0",
-   "sel": "35.5",
+   "sel": "35.6",
    "pts": 65,
    "fx": [
     {
@@ -474,5 +474,5 @@
   }
  },
  "ok": true,
- "updated": "2026-12-30 22:22"
+ "updated": "2026-12-30 23:18"
 }
