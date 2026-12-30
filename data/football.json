@@ -61,34 +61,74 @@
  ],
  "pl": [
   {
-   "date": "2026-12-29T19:30Z",
-   "name": "LEE @ HUL",
-   "home": "Hull City",
-   "away": "Leeds United",
-   "hs": "0",
-   "as": "5",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-29T19:30Z",
-   "name": "BHA @ TOT",
-   "home": "Tottenham Hotspur",
-   "away": "Brighton & Hove Albion",
-   "hs": "1",
-   "as": "1",
-   "state": "post",
-   "detail": "FT"
-  },
-  {
-   "date": "2026-12-29T20:15Z",
-   "name": "MNC @ EVE",
-   "home": "Everton",
-   "away": "Manchester City",
+   "date": "2026-12-30T19:30Z",
+   "name": "BRE @ COV",
+   "home": "Coventry City",
+   "away": "Brentford",
    "hs": "0",
    "as": "0",
-   "state": "post",
-   "detail": "FT"
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-30T19:30Z",
+   "name": "BOU @ CRY",
+   "home": "Crystal Palace",
+   "away": "AFC Bournemouth",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-30T19:30Z",
+   "name": "ARS @ FUL",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-30T19:30Z",
+   "name": "SUN @ MAN",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-30T19:30Z",
+   "name": "NFO @ NEW",
+   "home": "Newcastle United",
+   "away": "Nottingham Forest",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-30T20:15Z",
+   "name": "LIV @ AVL",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
+  },
+  {
+   "date": "2026-12-30T20:15Z",
+   "name": "CHE @ IPS",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "hs": "0",
+   "as": "0",
+   "state": "pre",
+   "detail": "Scheduled"
   }
  ],
  "plTop": [
@@ -130,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-30 10:18"
+ "updated": "2026-12-30 11:21"
 }
