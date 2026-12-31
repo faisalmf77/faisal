@@ -3,37 +3,37 @@
   {
    "sym": "ASTI",
    "name": "Ascent Solar Technologies, Inc",
-   "price": 0.5788,
-   "chg": -14.88,
+   "price": 0.581,
+   "chg": 0.35,
    "cur": "USD",
-   "time": "12-31 00:00",
+   "time": "12-31 18:19",
    "label": "Ascent Solar Technologies, Inc"
   },
   {
    "sym": "OLB",
    "name": "The OLB Group, Inc.",
    "price": 2.02,
-   "chg": -6.05,
+   "chg": 0.0,
    "cur": "USD",
-   "time": "12-31 00:00",
+   "time": "12-31 18:00",
    "label": "The OLB Group, Inc."
   },
   {
    "sym": "DVLT",
    "name": "Datavault AI Inc.",
-   "price": 0.0151,
-   "chg": -24.5,
+   "price": 0.0141,
+   "chg": -29.5,
    "cur": "USD",
-   "time": "12-31 16:56",
+   "time": "12-31 18:05",
    "label": "Datavault AI Inc."
   },
   {
    "sym": "FIG",
    "name": "Figma, Inc.",
-   "price": 13.89,
-   "chg": -1.56,
+   "price": 13.675,
+   "chg": -1.55,
    "cur": "USD",
-   "time": "12-31 00:00",
+   "time": "12-31 18:20",
    "label": "Figma, Inc."
   },
   {
@@ -53,10 +53,10 @@
   {
    "sym": "SOUN",
    "name": "SoundHound AI, Inc.",
-   "price": 2.55,
-   "chg": -4.85,
+   "price": 2.475,
+   "chg": -2.94,
    "cur": "USD",
-   "time": "12-31 00:00",
+   "time": "12-31 18:20",
    "label": "SoundHound AI, Inc."
   },
   {
@@ -80,13 +80,13 @@
   {
    "sym": "ARKK",
    "name": "ARK Innovation ETF",
-   "price": 74.67,
-   "chg": -1.18,
+   "price": 74.06,
+   "chg": -0.82,
    "cur": "USD",
-   "time": "12-31 00:00",
+   "time": "12-31 18:20",
    "label": "ARK Innovation ETF"
   }
  ],
  "ok": true,
- "updated": "2026-12-31 17:27"
+ "updated": "2026-12-31 18:20"
 }
