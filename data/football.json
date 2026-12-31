@@ -66,9 +66,9 @@
    "home": "Coventry City",
    "away": "Brentford",
    "hs": "1",
-   "as": "2",
-   "state": "in",
-   "detail": "45'+4'"
+   "as": "3",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-30T19:30Z",
@@ -76,9 +76,9 @@
    "home": "Crystal Palace",
    "away": "AFC Bournemouth",
    "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "45'+4'"
+   "as": "2",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-30T19:30Z",
@@ -87,18 +87,18 @@
    "away": "Arsenal",
    "hs": "1",
    "as": "2",
-   "state": "in",
-   "detail": "HT"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-30T19:30Z",
    "name": "SUN @ MAN",
    "home": "Manchester United",
    "away": "Sunderland",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
-   "state": "in",
-   "detail": "HT"
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-30T19:30Z",
@@ -106,19 +106,19 @@
    "home": "Newcastle United",
    "away": "Nottingham Forest",
    "hs": "2",
-   "as": "0",
-   "state": "in",
-   "detail": "45'+4'"
+   "as": "2",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-30T20:15Z",
    "name": "LIV @ AVL",
    "home": "Aston Villa",
    "away": "Liverpool",
-   "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "3'"
+   "hs": "2",
+   "as": "5",
+   "state": "post",
+   "detail": "FT"
   },
   {
    "date": "2026-12-30T20:15Z",
@@ -126,16 +126,16 @@
    "home": "Ipswich Town",
    "away": "Chelsea",
    "hs": "0",
-   "as": "0",
-   "state": "in",
-   "detail": "4'"
+   "as": "4",
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
   {
    "team": "Arsenal",
-   "gamesPlayed": "17",
-   "points": "38",
+   "gamesPlayed": "18",
+   "points": "41",
    "rank": "1"
   },
   {
@@ -151,24 +151,24 @@
    "rank": "3"
   },
   {
-   "team": "Leeds United",
+   "team": "Liverpool",
    "gamesPlayed": "18",
-   "points": "30",
+   "points": "33",
    "rank": "4"
   },
   {
-   "team": "Liverpool",
-   "gamesPlayed": "17",
+   "team": "Leeds United",
+   "gamesPlayed": "18",
    "points": "30",
    "rank": "5"
   },
   {
-   "team": "Aston Villa",
-   "gamesPlayed": "17",
-   "points": "28",
+   "team": "Brentford",
+   "gamesPlayed": "18",
+   "points": "29",
    "rank": "6"
   }
  ],
  "ok": true,
- "updated": "2026-12-30 23:18"
+ "updated": "2026-12-31 07:17"
 }
