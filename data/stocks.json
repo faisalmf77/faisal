@@ -44,10 +44,10 @@
   {
    "sym": "2222.SR",
    "name": "Saudi Arabian Oil Co.",
-   "price": 26.28,
-   "chg": 0.15,
+   "price": 26.26,
+   "chg": 0.08,
    "cur": "SAR",
-   "time": "12-30 15:18",
+   "time": "12-31 10:08",
    "label": "أرامكو"
   },
   {
@@ -62,10 +62,10 @@
   {
    "sym": "^TASI.SR",
    "name": "Tadawul All Shares Index",
-   "price": 9765.54,
-   "chg": 0.18,
+   "price": 9766.32,
+   "chg": 0.01,
    "cur": "SAR",
-   "time": "12-30 15:19",
+   "time": "12-31 10:08",
    "label": "تاسي"
   },
   {
@@ -74,7 +74,7 @@
    "price": 58.55,
    "chg": 1.04,
    "cur": "SAR",
-   "time": "12-30 15:18",
+   "time": "12-31 10:08",
    "label": "الراجحي"
   },
   {
@@ -88,5 +88,5 @@
   }
  ],
  "ok": true,
- "updated": "2026-12-31 09:23"
+ "updated": "2026-12-31 10:23"
 }
