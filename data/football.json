@@ -1,12 +1,12 @@
 {
  "nassr": {
   "last": {
-   "date": "2026-12-16T16:00Z",
-   "name": "NSR @ FAY",
-   "home": "Al Fayha",
-   "away": "Al Nassr",
-   "hs": "2",
-   "as": "4",
+   "date": "2027-01-01T16:30Z",
+   "name": "HIL @ NSR",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "hs": "0",
+   "as": "1",
    "state": "post",
    "detail": "FT"
   },
@@ -22,7 +22,7 @@
   },
   "pos": {
    "team": "Al Nassr",
-   "gamesPlayed": "16",
+   "gamesPlayed": "17",
    "points": "40",
    "rank": "2"
   }
@@ -30,13 +30,13 @@
  "ksaTop": [
   {
    "team": "Al Hilal",
-   "gamesPlayed": "16",
-   "points": "43",
+   "gamesPlayed": "17",
+   "points": "46",
    "rank": "1"
   },
   {
    "team": "Al Nassr",
-   "gamesPlayed": "16",
+   "gamesPlayed": "17",
    "points": "40",
    "rank": "2"
   },
@@ -110,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2027-01-01 21:20"
+ "updated": "2027-01-01 22:15"
 }
