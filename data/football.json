@@ -11,14 +11,14 @@
    "detail": "FT"
   },
   "next": {
-   "date": "2027-01-01T16:30Z",
-   "name": "HIL @ NSR",
-   "home": "Al Nassr",
-   "away": "Al Hilal",
+   "date": "2027-01-07T16:30Z",
+   "name": "NSR @ FAT",
+   "home": "Al Fateh",
+   "away": "Al Nassr",
    "hs": {},
    "as": {},
    "state": "pre",
-   "detail": "1/1 - 11:30 AM EST"
+   "detail": "1/7 - 11:30 AM EST"
   },
   "pos": {
    "team": "Al Nassr",
@@ -110,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2027-01-01 19:25"
+ "updated": "2027-01-01 20:23"
 }
