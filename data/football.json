@@ -65,10 +65,10 @@
    "name": "MAN @ BHA",
    "home": "Brighton & Hove Albion",
    "away": "Manchester United",
-   "hs": "1",
-   "as": "0",
+   "hs": "4",
+   "as": "2",
    "state": "in",
-   "detail": "HT"
+   "detail": "90'+4'"
   },
   {
    "date": "2027-01-02T15:00Z",
@@ -170,5 +170,5 @@
   }
  ],
  "ok": true,
- "updated": "2027-01-02 16:21"
+ "updated": "2027-01-02 17:21"
 }
