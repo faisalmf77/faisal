@@ -65,10 +65,10 @@
    "name": "EVE @ LEE",
    "home": "Leeds United",
    "away": "Everton",
-   "hs": "1",
-   "as": "0",
-   "state": "in",
-   "detail": "21'"
+   "hs": "3",
+   "as": "1",
+   "state": "post",
+   "detail": "FT"
   }
  ],
  "plTop": [
@@ -91,15 +91,15 @@
    "rank": "3"
   },
   {
-   "team": "Liverpool",
-   "gamesPlayed": "18",
+   "team": "Leeds United",
+   "gamesPlayed": "19",
    "points": "33",
    "rank": "4"
   },
   {
-   "team": "Leeds United",
+   "team": "Liverpool",
    "gamesPlayed": "18",
-   "points": "30",
+   "points": "33",
    "rank": "5"
   },
   {
@@ -110,5 +110,5 @@
   }
  ],
  "ok": true,
- "updated": "2027-01-01 23:21"
+ "updated": "2027-01-02 07:16"
 }
